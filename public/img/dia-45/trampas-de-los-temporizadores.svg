@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Cuatro trampas de los temporizadores</title>
+  <desc id="d">Primera trampa: setTimeout de saludar con paréntesis llama a la función en el acto y pasa su resultado; hay que pasar la función sin paréntesis. Segunda: un método pasado directamente pierde su this, y persona.saludar muestra Hola undefined; se arregla con una función flecha o con bind. Tercera: en un bucle con var, todas las funciones ven el mismo valor final, 3, 3, 3, y con let cada vuelta tiene el suyo, 0, 1, 2. Cuarta: un setInterval que no se cancela sigue ejecutándose para siempre, y hay que guardar su identificador y llamar a clearInterval.</desc>
+  <rect width="860" height="440" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Cuatro trampas habituales</text>
+  <rect x="20" y="56" width="400" height="174" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#7f1d1d">1 · Llamar a la función</text>
+  <text x="38" y="116" text-anchor="start" font-size="15" font-weight="800" fill="#b91c1c">✘</text>
+  <text x="62" y="116" text-anchor="start" font-size="12.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">setTimeout(saludar(), 1000)</text>
+  <text x="62" y="136" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">se ejecuta ya, y pasa su resultado</text>
+  <text x="38" y="172" text-anchor="start" font-size="15" font-weight="800" fill="#15803d">✔</text>
+  <text x="62" y="172" text-anchor="start" font-size="12.5" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">setTimeout(saludar, 1000)</text>
+  <text x="62" y="192" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">sin paréntesis: se pasa la función</text>
+  <rect x="440" y="56" width="400" height="174" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="640" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#78350f">2 · Perder this</text>
+  <text x="458" y="116" text-anchor="start" font-size="15" font-weight="800" fill="#b91c1c">✘</text>
+  <text x="482" y="116" text-anchor="start" font-size="12.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">setTimeout(persona.saludar, 100)</text>
+  <text x="482" y="136" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">Hola, undefined</text>
+  <text x="458" y="172" text-anchor="start" font-size="15" font-weight="800" fill="#15803d">✔</text>
+  <text x="482" y="172" text-anchor="start" font-size="12.5" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">() => persona.saludar()</text>
+  <text x="482" y="192" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">o persona.saludar.bind(persona)</text>
+  <rect x="20" y="246" width="400" height="174" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="220" y="276" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">3 · var en un bucle</text>
+  <text x="38" y="306" text-anchor="start" font-size="15" font-weight="800" fill="#b91c1c">✘</text>
+  <text x="62" y="306" text-anchor="start" font-size="12.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">for (var i...) setTimeout(...)</text>
+  <text x="62" y="326" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">muestra 3, 3, 3</text>
+  <text x="38" y="362" text-anchor="start" font-size="15" font-weight="800" fill="#15803d">✔</text>
+  <text x="62" y="362" text-anchor="start" font-size="12.5" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">for (let i...) setTimeout(...)</text>
+  <text x="62" y="382" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">muestra 0, 1, 2</text>
+  <rect x="440" y="246" width="400" height="174" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="640" y="276" text-anchor="middle" font-size="16" font-weight="800" fill="#4c1d95">4 · No cancelar</text>
+  <text x="458" y="306" text-anchor="start" font-size="15" font-weight="800" fill="#b91c1c">✘</text>
+  <text x="482" y="306" text-anchor="start" font-size="12.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">setInterval(fn, 1000)</text>
+  <text x="482" y="326" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">sigue ejecutándose para siempre</text>
+  <text x="458" y="362" text-anchor="start" font-size="15" font-weight="800" fill="#15803d">✔</text>
+  <text x="482" y="362" text-anchor="start" font-size="12.5" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">const id = setInterval(...)</text>
+  <text x="482" y="382" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">clearInterval(id) para detenerlo</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">setTimeout recursivo frente a setInterval</title>
+  <desc id="d">Con setTimeout recursivo, cada repetición programa la siguiente cuando termina, así que entre dos repeticiones siempre hay una pausa garantizada de la duración del retraso. Con setInterval, si la función tarda más que el intervalo, las repeticiones pueden quedar seguidas, sin pausa, y el tiempo entre ellas puede ser mayor que el pedido. MDN recomienda el patrón recursivo cuando la lógica puede tardar más que el intervalo.</desc>
+  <rect width="860" height="420" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">¿Qué pasa si la función es más lenta que el intervalo?</text>
+  <rect x="20" y="56" width="820" height="150" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="36" y="84" text-anchor="start" font-size="14" font-weight="800" fill="#14532d">setTimeout recursivo (retraso 100 ms, la función tarda 150 ms)</text>
+  <rect x="40.0" y="108" width="165.0" height="40" rx="8" fill="#16a34a"/>
+  <text x="122.5" y="134" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <rect x="205.0" y="108" width="110.00000000000001" height="40" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="260.0" y="134" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d">100 ms</text>
+  <rect x="315.0" y="108" width="165.0" height="40" rx="8" fill="#16a34a"/>
+  <text x="397.5" y="134" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <rect x="480.00000000000006" y="108" width="110.00000000000001" height="40" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="535.0000000000001" y="134" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d">100 ms</text>
+  <rect x="590.0" y="108" width="165.0" height="40" rx="8" fill="#16a34a"/>
+  <text x="672.5" y="134" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <text x="36" y="182" text-anchor="start" font-size="13" font-weight="500" fill="#14532d">La siguiente se programa cuando termina la anterior: siempre hay una pausa.</text>
+  <rect x="20" y="226" width="820" height="150" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="36" y="254" text-anchor="start" font-size="14" font-weight="800" fill="#78350f">setInterval(fn, 100), la función tarda 150 ms</text>
+  <rect x="40.0" y="278" width="165.0" height="40" rx="8" fill="#d97706"/>
+  <text x="122.5" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <rect x="205.0" y="278" width="165.0" height="40" rx="8" fill="#d97706"/>
+  <text x="287.5" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <rect x="370.0" y="278" width="165.0" height="40" rx="8" fill="#d97706"/>
+  <text x="452.5" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <text x="36" y="352" text-anchor="start" font-size="13" font-weight="500" fill="#78350f">Las repeticiones pueden quedar seguidas, sin pausa, y llegar más tarde de lo pedido.</text>
+  <text x="430" y="404" text-anchor="middle" font-size="13" font-weight="500" fill="#64748b">MDN recomienda el patrón recursivo cuando la lógica puede tardar más que el intervalo.</text>
+</svg>

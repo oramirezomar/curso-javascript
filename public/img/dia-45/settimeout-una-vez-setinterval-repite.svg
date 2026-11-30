@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">setTimeout se ejecuta una vez, setInterval se repite</title>
+  <desc id="d">Línea de tiempo en milisegundos. setTimeout con 500 ms ejecuta la función una sola vez, a los 500 ms. setInterval con 300 ms la ejecuta a los 300, 600, 900 y 1200 ms, hasta que clearInterval lo detiene. Ninguno ejecuta nada en el instante cero.</desc>
+  <rect width="860" height="430" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Una vez, o cada cierto tiempo</text>
+  <path d="M60.0 290 L658.0 290" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M60.0 284 L60.0 298" stroke="#4d290b" stroke-width="2.5" fill="none"/>
+  <text x="60.0" y="312" text-anchor="middle" font-size="12" font-weight="700" fill="#4d290b" font-family="ui-monospace, Menlo, monospace">0 ms</text>
+  <path d="M198.0 284 L198.0 298" stroke="#4d290b" stroke-width="2.5" fill="none"/>
+  <text x="198.0" y="312" text-anchor="middle" font-size="12" font-weight="700" fill="#4d290b" font-family="ui-monospace, Menlo, monospace">300 ms</text>
+  <path d="M290.0 284 L290.0 298" stroke="#4d290b" stroke-width="2.5" fill="none"/>
+  <text x="290.0" y="328" text-anchor="middle" font-size="12" font-weight="700" fill="#4d290b" font-family="ui-monospace, Menlo, monospace">500 ms</text>
+  <path d="M336.0 284 L336.0 298" stroke="#4d290b" stroke-width="2.5" fill="none"/>
+  <text x="336.0" y="312" text-anchor="middle" font-size="12" font-weight="700" fill="#4d290b" font-family="ui-monospace, Menlo, monospace">600 ms</text>
+  <path d="M474.0 284 L474.0 298" stroke="#4d290b" stroke-width="2.5" fill="none"/>
+  <text x="474.0" y="312" text-anchor="middle" font-size="12" font-weight="700" fill="#4d290b" font-family="ui-monospace, Menlo, monospace">900 ms</text>
+  <path d="M612.0 284 L612.0 298" stroke="#4d290b" stroke-width="2.5" fill="none"/>
+  <text x="612.0" y="312" text-anchor="middle" font-size="12" font-weight="700" fill="#4d290b" font-family="ui-monospace, Menlo, monospace">1200 ms</text>
+  <text x="20" y="72" text-anchor="start" font-size="13" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">setTimeout(fn, 500)</text>
+  <rect x="256.0" y="84" width="68" height="44" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="290.0" y="112" text-anchor="middle" font-size="16" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <path d="M290.0 128 L290.0 284" stroke="#16a34a" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+  <text x="20" y="160" text-anchor="start" font-size="13" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">setInterval(fn, 300)</text>
+  <rect x="164.0" y="172" width="68" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="198.0" y="200" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <path d="M198.0 216 L198.0 284" stroke="#2563eb" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+  <rect x="302.0" y="172" width="68" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="336.0" y="200" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <path d="M336.0 216 L336.0 284" stroke="#2563eb" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+  <rect x="440.0" y="172" width="68" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="474.0" y="200" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <path d="M474.0 216 L474.0 284" stroke="#2563eb" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+  <rect x="578.0" y="172" width="68" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="612.0" y="200" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">fn</text>
+  <path d="M612.0 216 L612.0 284" stroke="#2563eb" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+  <rect x="658.0" y="172" width="160" height="44" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="738.0" y="200" text-anchor="middle" font-size="12.5" font-weight="800" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">clearInterval(id)</text>
+  <text x="20" y="358" text-anchor="start" font-size="13" font-weight="600" fill="#475569">Nada se ejecuta en 0 ms: la primera vez es después del retraso.</text>
+  <rect x="20" y="376" width="820" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="430" y="401" text-anchor="middle" font-size="13" font-weight="700" fill="#78350f">Los dos devuelven un identificador, que se pasa a clearTimeout o a clearInterval para cancelarlos</text>
+</svg>
