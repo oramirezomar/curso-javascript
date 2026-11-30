@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Anatomía de la clase Pelicula</title>
+  <desc id="d">La clase Pelicula tiene cuatro grupos de elementos. Campos privados: id, titulo, director, estreno, pais, generos y calificacion, y el campo estático GENEROS con la lista de géneros aceptados. Getters de solo lectura para cada campo, y pais y generos devuelven una copia. Miembros públicos: el método fichaTecnica y los métodos estáticos generosAceptados y crearVarias. Validadores privados y estáticos: requerido, validarTexto, validarId, validarEstreno, validarLista, validarGeneros y validarCalificacion. El constructor valida en orden y, si algo falla, lanza el error y la película no se crea.</desc>
+  <rect width="860" height="470" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">class Pelicula</text>
+  <rect x="24" y="56" width="156" height="272" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="102.0" y="86" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">Campos privados</text>
+  <text x="38" y="118" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">#id</text>
+  <text x="38" y="144" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">#titulo</text>
+  <text x="38" y="170" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">#director</text>
+  <text x="38" y="196" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">#estreno</text>
+  <text x="38" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">#pais</text>
+  <text x="38" y="248" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">#generos</text>
+  <text x="38" y="274" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">#calificacion</text>
+  <text x="38" y="300" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">static #GENEROS</text>
+  <rect x="192" y="56" width="168" height="272" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="276.0" y="86" text-anchor="middle" font-size="15" font-weight="800" fill="#14532d">Solo lectura (getters)</text>
+  <text x="206" y="118" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">id</text>
+  <text x="206" y="144" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">titulo</text>
+  <text x="206" y="170" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">director</text>
+  <text x="206" y="196" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">estreno</text>
+  <text x="206" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">pais  (copia)</text>
+  <text x="206" y="248" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">generos  (copia)</text>
+  <text x="206" y="274" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">calificacion</text>
+  <rect x="372" y="56" width="220" height="272" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="482.0" y="86" text-anchor="middle" font-size="15" font-weight="800" fill="#78350f">Públicos</text>
+  <text x="386" y="118" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">fichaTecnica()</text>
+  <text x="386" y="144" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">static generosAceptados()</text>
+  <text x="386" y="170" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">static crearVarias(lista)</text>
+  <rect x="604" y="56" width="240" height="272" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="724.0" y="86" text-anchor="middle" font-size="15" font-weight="800" fill="#4c1d95">Validadores privados</text>
+  <text x="618" y="118" text-anchor="start" font-size="12" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">static #requerido</text>
+  <text x="618" y="144" text-anchor="start" font-size="12" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">static #validarTexto</text>
+  <text x="618" y="170" text-anchor="start" font-size="12" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">static #validarId</text>
+  <text x="618" y="196" text-anchor="start" font-size="12" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">static #validarEstreno</text>
+  <text x="618" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">static #validarLista</text>
+  <text x="618" y="248" text-anchor="start" font-size="12" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">static #validarGeneros</text>
+  <text x="618" y="274" text-anchor="start" font-size="12" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">static #validarCalificacion</text>
+  <rect x="24" y="346" width="812" height="104" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="42" y="376" text-anchor="start" font-size="14" font-weight="800" fill="#7c2d12">El constructor valida en este orden:</text>
+  <text x="42" y="402" text-anchor="start" font-size="13.5" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">id, titulo, director, estreno, pais, generos, calificacion</text>
+  <text x="42" y="430" text-anchor="start" font-size="13.5" font-weight="500" fill="#7c2d12">Si algo falla, lanza el error y la película no se crea. No existe una película inválida.</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 490" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Las reglas de cada campo</title>
+  <desc id="d">Tabla con las reglas de los siete campos y los errores que lanzan. id: texto de 9 caracteres con dos letras minúsculas y siete dígitos; TypeError si no es texto, RangeError si el formato falla. titulo: texto no vacío de hasta 100 caracteres. director: texto no vacío de hasta 50 caracteres. estreno: número entero de cuatro cifras; TypeError si no es un número finito, RangeError si es decimal o está fuera de 1000 a 9999. pais: arreglo no vacío de textos sin repetidos. generos: igual que pais, y todos dentro de la lista de 28 géneros aceptados. calificacion: número de 0 a 10, redondeado a un decimal.</desc>
+  <rect width="860" height="490" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Qué se valida en cada campo</text>
+  <rect x="20" y="52" width="110" height="34" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="75.0" y="74" text-anchor="middle" font-size="13.5" font-weight="800" fill="#475569">Campo</text>
+  <rect x="138" y="52" width="320" height="34" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="298.0" y="74" text-anchor="middle" font-size="13.5" font-weight="800" fill="#475569">Regla</text>
+  <rect x="468" y="52" width="182" height="34" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="559.0" y="74" text-anchor="middle" font-size="13.5" font-weight="800" fill="#78350f">TypeError si…</text>
+  <rect x="660" y="52" width="180" height="34" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="750.0" y="74" text-anchor="middle" font-size="13.5" font-weight="800" fill="#7f1d1d">RangeError si…</text>
+  <rect x="20" y="96" width="110" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="75.0" y="125" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">id</text>
+  <rect x="138" y="96" width="320" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="150" y="116" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">Texto de 9 caracteres: dos letras</text>
+  <text x="150" y="133" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">minúsculas y siete dígitos</text>
+  <rect x="468" y="96" width="182" height="48" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="2.5"/>
+  <text x="480" y="125" text-anchor="start" font-size="12" font-weight="600" fill="#78350f">no es texto</text>
+  <rect x="660" y="96" width="180" height="48" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="2.5"/>
+  <text x="672" y="125" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">el formato no coincide</text>
+  <rect x="20" y="151" width="110" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="75.0" y="180" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">titulo</text>
+  <rect x="138" y="151" width="320" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="150" y="171" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">Texto no vacío, hasta 100 caracteres</text>
+  <text x="150" y="188" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">(sin espacios en los extremos)</text>
+  <rect x="468" y="151" width="182" height="48" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="2.5"/>
+  <text x="480" y="180" text-anchor="start" font-size="12" font-weight="600" fill="#78350f">no es texto</text>
+  <rect x="660" y="151" width="180" height="48" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="2.5"/>
+  <text x="672" y="180" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">está vacío o es muy largo</text>
+  <rect x="20" y="206" width="110" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="75.0" y="235" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">director</text>
+  <rect x="138" y="206" width="320" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="150" y="226" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">Texto no vacío, hasta 50 caracteres</text>
+  <text x="150" y="243" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">(sin espacios en los extremos)</text>
+  <rect x="468" y="206" width="182" height="48" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="2.5"/>
+  <text x="480" y="235" text-anchor="start" font-size="12" font-weight="600" fill="#78350f">no es texto</text>
+  <rect x="660" y="206" width="180" height="48" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="2.5"/>
+  <text x="672" y="235" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">está vacío o es muy largo</text>
+  <rect x="20" y="261" width="110" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="75.0" y="290" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">estreno</text>
+  <rect x="138" y="261" width="320" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="150" y="281" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">Entero de cuatro cifras</text>
+  <text x="150" y="298" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">(de 1000 a 9999)</text>
+  <rect x="468" y="261" width="182" height="48" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="2.5"/>
+  <text x="480" y="290" text-anchor="start" font-size="12" font-weight="600" fill="#78350f">no es un número finito</text>
+  <rect x="660" y="261" width="180" height="48" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="2.5"/>
+  <text x="672" y="281" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">tiene decimales o no</text>
+  <text x="672" y="298" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">tiene cuatro cifras</text>
+  <rect x="20" y="316" width="110" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="75.0" y="345" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">pais</text>
+  <rect x="138" y="316" width="320" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="150" y="336" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">Arreglo no vacío de textos</text>
+  <text x="150" y="353" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">no vacíos, sin repetidos</text>
+  <rect x="468" y="316" width="182" height="48" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="2.5"/>
+  <text x="480" y="336" text-anchor="start" font-size="12" font-weight="600" fill="#78350f">no es un arreglo, o hay</text>
+  <text x="480" y="353" text-anchor="start" font-size="12" font-weight="600" fill="#78350f">algo que no es texto</text>
+  <rect x="660" y="316" width="180" height="48" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="2.5"/>
+  <text x="672" y="336" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">vacío, repetidos o</text>
+  <text x="672" y="353" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">un texto vacío</text>
+  <rect x="20" y="371" width="110" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="75.0" y="400" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">generos</text>
+  <rect x="138" y="371" width="320" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="150" y="391" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">Como pais, y además todos</text>
+  <text x="150" y="408" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">en la lista de 28 géneros</text>
+  <rect x="468" y="371" width="182" height="48" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="2.5"/>
+  <text x="480" y="400" text-anchor="start" font-size="12" font-weight="600" fill="#78350f">como pais</text>
+  <rect x="660" y="371" width="180" height="48" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="2.5"/>
+  <text x="672" y="391" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">como pais, o un género</text>
+  <text x="672" y="408" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">que no está aceptado</text>
+  <rect x="20" y="426" width="110" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="75.0" y="455" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">calificacion</text>
+  <rect x="138" y="426" width="320" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="150" y="446" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">Número de 0 a 10</text>
+  <text x="150" y="463" text-anchor="start" font-size="12.5" font-weight="500" fill="#1f2937">(se redondea a un decimal)</text>
+  <rect x="468" y="426" width="182" height="48" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="2.5"/>
+  <text x="480" y="455" text-anchor="start" font-size="12" font-weight="600" fill="#78350f">no es un número finito</text>
+  <rect x="660" y="426" width="180" height="48" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="2.5"/>
+  <text x="672" y="455" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">está fuera de 0 a 10</text>
+</svg>

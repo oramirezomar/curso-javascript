@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">console.error frente a throw</title>
+  <desc id="d">Con console.error, el constructor avisa de que la edad no es un número pero sigue adelante: se crea un objeto con una edad inválida, el texto veinte. Con throw, el constructor lanza un TypeError y se detiene: no existe ningún objeto, y el bloque catch recibe el error con su name y su message. TypeError indica un tipo incorrecto, y RangeError un valor fuera de lo admisible.</desc>
+  <rect width="860" height="420" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">¿Qué pasa cuando un dato no es válido?</text>
+  <rect x="20" y="56" width="400" height="252" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="18" font-weight="800" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">console.error</text>
+  <text x="220" y="112" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">new Malo("veinte")</text>
+  <text x="40" y="146" text-anchor="start" font-size="12.5" font-weight="500" fill="#7f1d1d">1  El constructor detecta que la edad no es un número</text>
+  <text x="40" y="176" text-anchor="start" font-size="12.5" font-weight="500" fill="#7f1d1d">2  console.error escribe un aviso en la consola</text>
+  <text x="40" y="206" text-anchor="start" font-size="12.5" font-weight="500" fill="#7f1d1d">3  El constructor sigue y asigna this.edad</text>
+  <text x="40" y="236" text-anchor="start" font-size="12.5" font-weight="500" fill="#7f1d1d">4  Existe un objeto con edad "veinte"</text>
+  <rect x="40" y="262" width="360" height="34" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="220" y="284" text-anchor="middle" font-size="13.5" font-weight="800" fill="#7f1d1d">Un objeto inválido en el programa</text>
+  <rect x="440" y="56" width="400" height="252" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="640" y="86" text-anchor="middle" font-size="18" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">throw</text>
+  <text x="640" y="112" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">new Bueno("veinte")</text>
+  <text x="460" y="146" text-anchor="start" font-size="12.5" font-weight="500" fill="#14532d">1  El constructor detecta que la edad no es un número</text>
+  <text x="460" y="176" text-anchor="start" font-size="12.5" font-weight="500" fill="#14532d">2  throw new TypeError("edad: debe ser un número")</text>
+  <text x="460" y="206" text-anchor="start" font-size="12.5" font-weight="500" fill="#14532d">3  El constructor se detiene</text>
+  <text x="460" y="236" text-anchor="start" font-size="12.5" font-weight="500" fill="#14532d">4  No existe ningún objeto: catch recibe el error</text>
+  <rect x="460" y="262" width="360" height="34" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="640" y="284" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14532d">No puede existir un objeto inválido</text>
+  <rect x="20" y="328" width="400" height="76" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="36" y="356" text-anchor="start" font-size="14" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">TypeError</text>
+  <text x="36" y="380" text-anchor="start" font-size="12.5" font-weight="500" fill="#78350f">El tipo es incorrecto, o falta el dato</text>
+  <rect x="440" y="328" width="400" height="76" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="456" y="356" text-anchor="start" font-size="14" font-weight="800" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">RangeError</text>
+  <text x="456" y="380" text-anchor="start" font-size="12.5" font-weight="500" fill="#4c1d95">El valor está fuera de lo admisible</text>
+</svg>

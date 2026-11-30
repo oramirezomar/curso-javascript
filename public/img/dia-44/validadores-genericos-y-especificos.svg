@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Validadores genéricos y específicos</title>
+  <desc id="d">Los validadores genéricos se reutilizan en los campos. requerido comprueba que el dato exista y lo usan todos los validadores. validarTexto recibe el nombre, el valor y un máximo, y lo usan titulo con 100 y director con 50. validarLista comprueba un arreglo no vacío de textos sin repetidos, y lo usan pais y generos; para generos, validarGeneros añade la comprobación contra la lista de géneros aceptados. id, estreno y calificacion tienen su propio validador específico.</desc>
+  <rect width="860" height="440" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Cada validador específico reutiliza uno genérico</text>
+  <rect x="20" y="70" width="330" height="72" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="34" y="96" text-anchor="start" font-size="12.5" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">#requerido(nombre, valor)</text>
+  <text x="34" y="118" text-anchor="start" font-size="12.5" font-weight="500" fill="#1e3a8a">lo llaman todos los validadores</text>
+  <text x="34" y="136" text-anchor="start" font-size="12.5" font-weight="500" fill="#1e3a8a">undefined o null: TypeError</text>
+  <rect x="20" y="170" width="330" height="84" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="34" y="196" text-anchor="start" font-size="12.5" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">#validarTexto(nombre, valor, maximo)</text>
+  <text x="34" y="218" text-anchor="start" font-size="12.5" font-weight="500" fill="#14532d">no vacío, hasta un máximo</text>
+  <text x="34" y="236" text-anchor="start" font-size="12.5" font-weight="500" fill="#14532d">de caracteres</text>
+  <rect x="20" y="286" width="330" height="84" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="34" y="312" text-anchor="start" font-size="12.5" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">#validarLista(nombre, valor)</text>
+  <text x="34" y="334" text-anchor="start" font-size="12.5" font-weight="500" fill="#78350f">arreglo no vacío de textos</text>
+  <text x="34" y="352" text-anchor="start" font-size="12.5" font-weight="500" fill="#78350f">sin repetidos</text>
+  <rect x="500" y="62" width="340" height="42" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="516" y="88" text-anchor="start" font-size="13.5" font-weight="800" fill="#475569" font-family="ui-monospace, Menlo, monospace">id</text>
+  <text x="826" y="88" text-anchor="end" font-size="11.5" font-weight="600" fill="#475569">#validarId</text>
+  <rect x="500" y="112" width="340" height="42" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="516" y="138" text-anchor="start" font-size="13.5" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">titulo</text>
+  <text x="826" y="138" text-anchor="end" font-size="11.5" font-weight="600" fill="#14532d">máximo 100</text>
+  <rect x="500" y="162" width="340" height="42" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="516" y="188" text-anchor="start" font-size="13.5" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">director</text>
+  <text x="826" y="188" text-anchor="end" font-size="11.5" font-weight="600" fill="#14532d">máximo 50</text>
+  <rect x="500" y="212" width="340" height="42" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="516" y="238" text-anchor="start" font-size="13.5" font-weight="800" fill="#475569" font-family="ui-monospace, Menlo, monospace">estreno</text>
+  <text x="826" y="238" text-anchor="end" font-size="11.5" font-weight="600" fill="#475569">#validarEstreno</text>
+  <rect x="500" y="262" width="340" height="42" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="516" y="288" text-anchor="start" font-size="13.5" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">pais</text>
+  <text x="826" y="288" text-anchor="end" font-size="11.5" font-weight="600" fill="#78350f">lista de textos</text>
+  <rect x="500" y="312" width="340" height="42" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="516" y="338" text-anchor="start" font-size="13.5" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">generos</text>
+  <text x="826" y="338" text-anchor="end" font-size="11.5" font-weight="600" fill="#78350f">#validarGeneros + lista aceptada</text>
+  <rect x="500" y="362" width="340" height="42" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="516" y="388" text-anchor="start" font-size="13.5" font-weight="800" fill="#475569" font-family="ui-monospace, Menlo, monospace">calificacion</text>
+  <text x="826" y="388" text-anchor="end" font-size="11.5" font-weight="600" fill="#475569">#validarCalificacion</text>
+  <path d="M350 212 L500 133" stroke="#16a34a" stroke-width="2.5" fill="none"/>
+  <path d="M350 212 L500 183" stroke="#16a34a" stroke-width="2.5" fill="none"/>
+  <path d="M350 328 L500 283" stroke="#d97706" stroke-width="2.5" fill="none"/>
+  <path d="M350 328 L500 333" stroke="#d97706" stroke-width="2.5" fill="none"/>
+  <text x="20" y="408" text-anchor="start" font-size="13" font-weight="500" fill="#64748b">id, estreno y calificacion tienen su propio validador.</text>
+  <text x="20" y="430" text-anchor="start" font-size="13" font-weight="500" fill="#64748b">Los demás campos reutilizan uno genérico.</text>
+</svg>
