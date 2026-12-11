@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Qué ocurre al asignar un valor a través de un proxy con validación</title>
+  <desc id="d">La asignación llega a la trampa set, que comprueba si la propiedad existe y si el tipo y el rango son válidos. Si no lo son, lanza un error y el objeto original no cambia. Si lo son, devuelve el resultado de Reflect.set, el objeto se actualiza y la trampa devuelve true.</desc>
+  <rect width="860" height="420" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Qué ocurre con proxy.edad = -3</text>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4d290b"/></marker></defs>
+  <rect x="20" y="60" width="230" height="70" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2.5"/>
+  <text x="135" y="92" text-anchor="middle" font-size="14" font-weight="800" fill="#1e293b" font-family="ui-monospace, Menlo, monospace">proxy.edad = -3</text>
+  <text x="135" y="114" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">asignación</text>
+  <rect x="320" y="60" width="250" height="70" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="445" y="90" text-anchor="middle" font-size="14" font-weight="800" fill="#7c2d12">Trampa set</text>
+  <text x="445" y="112" text-anchor="middle" font-size="11" font-weight="600" fill="#7c2d12">recibe objeto, clave y valor</text>
+  <path d="M 254 95 L 316 95" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <rect x="320" y="170" width="250" height="66" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="445" y="198" text-anchor="middle" font-size="13" font-weight="800" fill="#4c1d95">¿La propiedad existe?</text>
+  <text x="445" y="220" text-anchor="middle" font-size="12" font-weight="600" fill="#4c1d95">¿El tipo y el rango son válidos?</text>
+  <path d="M 445 134 L 445 166" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <rect x="20" y="280" width="380" height="120" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="210" y="310" text-anchor="middle" font-size="14" font-weight="800" fill="#7f1d1d">No es válido</text>
+  <text x="210" y="336" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">throw new RangeError(...)</text>
+  <text x="210" y="360" text-anchor="middle" font-size="12" font-weight="600" fill="#7f1d1d">El objeto original no cambia.</text>
+  <text x="210" y="380" text-anchor="middle" font-size="12" font-weight="600" fill="#7f1d1d">El error llega a quien asignó.</text>
+  <rect x="460" y="280" width="380" height="120" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="650" y="310" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">Es válido</text>
+  <text x="650" y="336" text-anchor="middle" font-size="11" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">return Reflect.set(objetivo, prop, valor)</text>
+  <text x="650" y="360" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">El objeto original se actualiza.</text>
+  <text x="650" y="380" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">La trampa devuelve true.</text>
+  <path d="M 380 240 L 250 276" stroke="#b91c1c" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <path d="M 510 240 L 620 276" stroke="#16a34a" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <text x="290" y="252" text-anchor="middle" font-size="12" font-weight="800" fill="#b91c1c">no</text>
+  <text x="590" y="252" text-anchor="middle" font-size="12" font-weight="800" fill="#15803d">sí</text>
+</svg>

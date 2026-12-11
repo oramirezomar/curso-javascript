@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 432" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Límites y cuidados con los proxies</title>
+  <desc id="d">Seis cuidados: el proxy tiene una identidad distinta del objeto, los objetos nativos como Map no funcionan con un proxy simple, los campos privados fallan cuando this es el proxy, las propiedades no configurables ni escribibles no admiten mentiras, cada operación tiene un coste, y los proxies revocables se pueden desactivar.</desc>
+  <rect width="860" height="432" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Límites y cuidados con los proxies</text>
+  <rect x="20" y="56" width="400" height="110" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="38" y="86" text-anchor="start" font-size="14" font-weight="800" fill="#7c2d12">Identidad distinta</text>
+  <text x="38" y="112" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">proxy !== objeto. Una comparación con el original</text>
+  <text x="38" y="130" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">falla, y un Set o un Map los trata como dos.</text>
+  <rect x="440" y="56" width="400" height="110" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="458" y="86" text-anchor="start" font-size="14" font-weight="800" fill="#7f1d1d">Objetos nativos</text>
+  <text x="458" y="112" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">Map, Set o Date guardan datos internos. Un proxy</text>
+  <text x="458" y="130" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">simple falla con TypeError. Hay que enlazar los</text>
+  <text x="458" y="148" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">métodos.</text>
+  <rect x="20" y="180" width="400" height="110" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="38" y="210" text-anchor="start" font-size="14" font-weight="800" fill="#4c1d95">Campos privados #</text>
+  <text x="38" y="236" text-anchor="start" font-size="12" font-weight="500" fill="#4c1d95">Un método que lee this.#x falla si this es el</text>
+  <text x="38" y="254" text-anchor="start" font-size="12" font-weight="500" fill="#4c1d95">proxy.</text>
+  <rect x="440" y="180" width="400" height="110" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="458" y="210" text-anchor="start" font-size="14" font-weight="800" fill="#1e3a8a">Reglas que no se pueden romper</text>
+  <text x="458" y="236" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a">Si una propiedad no es configurable ni escribible,</text>
+  <text x="458" y="254" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a">la trampa no puede mentir sobre ella: TypeError.</text>
+  <rect x="20" y="304" width="400" height="110" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="38" y="334" text-anchor="start" font-size="14" font-weight="800" fill="#14532d">Coste</text>
+  <text x="38" y="360" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">Cada operación pasa por el manejador. Conviene</text>
+  <text x="38" y="378" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">usarlos donde aportan algo, y no en cada objeto.</text>
+  <rect x="440" y="304" width="400" height="110" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2.5"/>
+  <text x="458" y="334" text-anchor="start" font-size="14" font-weight="800" fill="#1e293b">Revocables</text>
+  <text x="458" y="360" text-anchor="start" font-size="12" font-weight="500" fill="#1e293b">Proxy.revocable devuelve un proxy y una función</text>
+  <text x="458" y="378" text-anchor="start" font-size="12" font-weight="500" fill="#1e293b">revoke. Tras revocar, cualquier uso lanza</text>
+  <text x="458" y="396" text-anchor="start" font-size="12" font-weight="500" fill="#1e293b">TypeError.</text>
+</svg>
