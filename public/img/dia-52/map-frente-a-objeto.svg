@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 482" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Map y objeto normal, lado a lado</title>
+  <desc id="d">Tabla que compara un Map con un objeto: tipo de las claves, 19 frente a 19 en texto, claves heredadas, orden, tamaño, añadir y quitar, recorrido y JSON.stringify.</desc>
+  <rect width="860" height="482" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Map y objeto normal, lado a lado</text>
+  <rect x="20" y="56" width="820" height="40" rx="10" fill="#4d290b" stroke="#4d290b" stroke-width="1"/>
+  <text x="36" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">Aspecto</text>
+  <text x="300" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">Map</text>
+  <text x="580" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">Objeto</text>
+  <rect x="20" y="104" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="288" y="108" width="270" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="568" y="108" width="264" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="36" y="130" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Tipo de las claves</text>
+  <text x="300" y="130" text-anchor="start" font-size="13" font-weight="600" fill="#14532d">Cualquier valor</text>
+  <text x="580" y="130" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12">Texto o símbolo</text>
+  <rect x="20" y="150" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="288" y="154" width="270" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="568" y="154" width="264" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="36" y="176" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">19 y "19"</text>
+  <text x="300" y="176" text-anchor="start" font-size="13" font-weight="600" fill="#14532d">Dos claves distintas</text>
+  <text x="580" y="176" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12">La misma clave</text>
+  <rect x="20" y="196" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="288" y="200" width="270" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="568" y="200" width="264" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="36" y="222" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Claves que ya trae</text>
+  <text x="300" y="222" text-anchor="start" font-size="13" font-weight="600" fill="#14532d">Ninguna</text>
+  <text x="580" y="222" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12">Las del prototipo, como toString</text>
+  <rect x="20" y="242" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="288" y="246" width="270" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="568" y="246" width="264" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="36" y="268" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Orden</text>
+  <text x="300" y="268" text-anchor="start" font-size="13" font-weight="600" fill="#14532d">El de inserción</text>
+  <text x="580" y="268" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12">Los enteros primero, y luego el resto</text>
+  <rect x="20" y="288" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="288" y="292" width="270" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="568" y="292" width="264" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="36" y="314" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Cuántas entradas</text>
+  <text x="300" y="314" text-anchor="start" font-size="13" font-weight="600" fill="#14532d">map.size</text>
+  <text x="580" y="314" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12">Object.keys(o).length</text>
+  <rect x="20" y="334" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="288" y="338" width="270" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="568" y="338" width="264" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="36" y="360" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Añadir y quitar</text>
+  <text x="300" y="360" text-anchor="start" font-size="13" font-weight="600" fill="#14532d">set y delete</text>
+  <text x="580" y="360" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12">Asignar y delete</text>
+  <rect x="20" y="380" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="288" y="384" width="270" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="568" y="384" width="264" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="36" y="406" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Recorrer</text>
+  <text x="300" y="406" text-anchor="start" font-size="13" font-weight="600" fill="#14532d">for...of directo</text>
+  <text x="580" y="406" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12">Object.keys, values o entries</text>
+  <rect x="20" y="426" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="288" y="430" width="270" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="568" y="430" width="264" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="36" y="452" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Con JSON.stringify</text>
+  <text x="300" y="452" text-anchor="start" font-size="13" font-weight="600" fill="#14532d">Da {}</text>
+  <text x="580" y="452" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12">Da sus propiedades</text>
+</svg>

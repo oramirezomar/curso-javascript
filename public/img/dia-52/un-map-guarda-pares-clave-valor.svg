@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 512" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Un Map guarda pares clave y valor</title>
+  <desc id="d">Tabla de pares clave y valor de un Map con claves de varios tipos: el texto nombre, el número 19, el texto 19, el booleano true, null, NaN y un objeto. El número 19 y el texto 19 son claves distintas. Las claves no se convierten en texto.</desc>
+  <rect width="860" height="512" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Un Map guarda pares clave → valor</text>
+  <rect x="20" y="56" width="820" height="362" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="60" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#7c2d12">Clave</text>
+  <text x="390" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#7c2d12">Valor</text>
+  <text x="640" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#7c2d12">Tipo de la clave</text>
+  <rect x="40" y="104" width="160" height="38" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+  <text x="120" y="129" text-anchor="middle" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">"nombre"</text>
+  <path d="M 204 123 L 296 123" stroke="#4d290b" stroke-width="2" fill="none"/>
+  <path d="M 296 123 l -8 -5 l 0 10 z" fill="#4d290b" transform="translate(0 0)"/>
+  <rect x="300" y="104" width="180" height="38" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="390" y="129" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">"Mariana"</text>
+  <text x="510" y="129" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">texto</text>
+  <rect x="40" y="148" width="160" height="38" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+  <text x="120" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">19</text>
+  <path d="M 204 167 L 296 167" stroke="#4d290b" stroke-width="2" fill="none"/>
+  <path d="M 296 167 l -8 -5 l 0 10 z" fill="#4d290b" transform="translate(0 0)"/>
+  <rect x="300" y="148" width="180" height="38" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="390" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">"el número"</text>
+  <text x="510" y="173" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">número</text>
+  <rect x="40" y="192" width="160" height="38" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+  <text x="120" y="217" text-anchor="middle" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">"19"</text>
+  <path d="M 204 211 L 296 211" stroke="#4d290b" stroke-width="2" fill="none"/>
+  <path d="M 296 211 l -8 -5 l 0 10 z" fill="#4d290b" transform="translate(0 0)"/>
+  <rect x="300" y="192" width="180" height="38" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="390" y="217" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">"el texto"</text>
+  <text x="510" y="217" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">texto: no es el mismo que 19</text>
+  <rect x="40" y="236" width="160" height="38" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+  <text x="120" y="261" text-anchor="middle" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">true</text>
+  <path d="M 204 255 L 296 255" stroke="#4d290b" stroke-width="2" fill="none"/>
+  <path d="M 296 255 l -8 -5 l 0 10 z" fill="#4d290b" transform="translate(0 0)"/>
+  <rect x="300" y="236" width="180" height="38" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="390" y="261" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">"el booleano"</text>
+  <text x="510" y="261" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">booleano</text>
+  <rect x="40" y="280" width="160" height="38" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+  <text x="120" y="305" text-anchor="middle" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">null</text>
+  <path d="M 204 299 L 296 299" stroke="#4d290b" stroke-width="2" fill="none"/>
+  <path d="M 296 299 l -8 -5 l 0 10 z" fill="#4d290b" transform="translate(0 0)"/>
+  <rect x="300" y="280" width="180" height="38" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="390" y="305" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">"nulo"</text>
+  <text x="510" y="305" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">null</text>
+  <rect x="40" y="324" width="160" height="38" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+  <text x="120" y="349" text-anchor="middle" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">NaN</text>
+  <path d="M 204 343 L 296 343" stroke="#4d290b" stroke-width="2" fill="none"/>
+  <path d="M 296 343 l -8 -5 l 0 10 z" fill="#4d290b" transform="translate(0 0)"/>
+  <rect x="300" y="324" width="180" height="38" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="390" y="349" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">"no es número"</text>
+  <text x="510" y="349" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">NaN: igual a sí mismo</text>
+  <rect x="40" y="368" width="160" height="38" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+  <text x="120" y="393" text-anchor="middle" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">{ id: 1 }</text>
+  <path d="M 204 387 L 296 387" stroke="#4d290b" stroke-width="2" fill="none"/>
+  <path d="M 296 387 l -8 -5 l 0 10 z" fill="#4d290b" transform="translate(0 0)"/>
+  <rect x="300" y="368" width="180" height="38" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="390" y="393" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">"un objeto"</text>
+  <text x="510" y="393" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">objeto, por referencia</text>
+  <text x="430" y="410" text-anchor="start" font-size="1" font-weight="500" fill="#1f2937"></text>
+  <rect x="20" y="436" width="820" height="56" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="430" y="470" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Las claves no se convierten en texto, y se recuerdan en orden de inserción.</text>
+</svg>

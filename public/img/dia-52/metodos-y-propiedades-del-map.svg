@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 438" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Lo que se hace con un Map</title>
+  <desc id="d">Ocho tarjetas: new Map crea desde pares, set añade o sobrescribe y devuelve el Map, get devuelve el valor, has comprueba, delete quita, clear y size vacían y cuentan, keys values y entries son iteradores, y for of recorre cada par.</desc>
+  <rect width="860" height="438" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Lo que se hace con un Map</text>
+  <rect x="20" y="56" width="400" height="80" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="38" y="90" text-anchor="start" font-size="14" font-weight="800" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">new Map(pares)</text>
+  <text x="38" y="116" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">Crea el Map desde un iterable de pares [clave, valor]</text>
+  <rect x="440" y="56" width="400" height="80" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="458" y="90" text-anchor="start" font-size="14" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">set(clave, valor)</text>
+  <text x="458" y="116" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">Añade o sobrescribe, y devuelve el propio Map</text>
+  <rect x="20" y="150" width="400" height="80" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="38" y="184" text-anchor="start" font-size="14" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">get(clave)</text>
+  <text x="38" y="210" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a">Devuelve el valor, o undefined si no existe</text>
+  <rect x="440" y="150" width="400" height="80" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="458" y="184" text-anchor="start" font-size="14" font-weight="800" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">has(clave)</text>
+  <text x="458" y="210" text-anchor="start" font-size="12" font-weight="500" fill="#4c1d95">Devuelve true o false</text>
+  <rect x="20" y="244" width="400" height="80" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="38" y="278" text-anchor="start" font-size="14" font-weight="800" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">delete(clave)</text>
+  <text x="38" y="304" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">Quita la entrada, y devuelve true o false</text>
+  <rect x="440" y="244" width="400" height="80" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="458" y="278" text-anchor="start" font-size="14" font-weight="800" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">clear() y size</text>
+  <text x="458" y="304" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">Vacía el Map, y cuenta sus entradas</text>
+  <rect x="20" y="338" width="400" height="80" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="38" y="372" text-anchor="start" font-size="14" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">keys(), values(), entries()</text>
+  <text x="38" y="398" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">Iteradores en el orden de inserción</text>
+  <rect x="440" y="338" width="400" height="80" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="458" y="372" text-anchor="start" font-size="14" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">for (const [k, v] of mapa)</text>
+  <text x="458" y="398" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a">Recorre cada par con desestructuración</text>
+</svg>

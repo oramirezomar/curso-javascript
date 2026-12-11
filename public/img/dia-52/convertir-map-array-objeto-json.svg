@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 434" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Convertir un Map en array, en objeto y en JSON</title>
+  <desc id="d">Un Map se crea desde un array de pares con new Map, y se convierte en array de pares con el spread o con Array.from. Se convierte en objeto con Object.fromEntries, y se crea desde un objeto con new Map y Object.entries. JSON.stringify de un Map da llaves vacías, y hay que convertirlo antes en un array.</desc>
+  <rect width="860" height="434" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Convertir un Map en array, en objeto y en JSON</text>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4d290b"/></marker></defs>
+  <rect x="20" y="60" width="200" height="100" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="120" y="98" text-anchor="middle" font-size="15" font-weight="800" fill="#7c2d12">Array de pares</text>
+  <text x="120" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">[["a", 1], ["b", 2]]</text>
+  <rect x="330" y="60" width="200" height="100" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="430" y="98" text-anchor="middle" font-size="20" font-weight="800" fill="#14532d">Map</text>
+  <text x="430" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">new Map([["a", 1]])</text>
+  <rect x="640" y="60" width="200" height="100" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="740" y="98" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">Objeto</text>
+  <text x="740" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">{ a: 1, b: 2 }</text>
+  <path d="M 224 92 L 326 92" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <circle cx="275" cy="76" r="11" fill="#4d290b"/>
+  <text x="275" y="81" text-anchor="middle" font-size="13" font-weight="800" fill="#fffdf7">1</text>
+  <path d="M 326 130 L 224 130" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <circle cx="275" cy="150" r="11" fill="#4d290b"/>
+  <text x="275" y="155" text-anchor="middle" font-size="13" font-weight="800" fill="#fffdf7">2</text>
+  <path d="M 534 130 L 636 130" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <circle cx="585" cy="150" r="11" fill="#4d290b"/>
+  <text x="585" y="155" text-anchor="middle" font-size="13" font-weight="800" fill="#fffdf7">3</text>
+  <path d="M 636 92 L 534 92" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <circle cx="585" cy="76" r="11" fill="#4d290b"/>
+  <text x="585" y="81" text-anchor="middle" font-size="13" font-weight="800" fill="#fffdf7">4</text>
+  <rect x="20" y="190" width="820" height="130" rx="12" fill="#fffdf7" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="44" cy="213" r="10" fill="#4d290b"/>
+  <text x="44" y="218" text-anchor="middle" font-size="12" font-weight="800" fill="#fffdf7">1</text>
+  <text x="66" y="218" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Array de pares → Map</text>
+  <text x="320" y="218" text-anchor="start" font-size="13" font-weight="600" fill="#334155" font-family="ui-monospace, Menlo, monospace">new Map(pares)</text>
+  <circle cx="44" cy="239" r="10" fill="#4d290b"/>
+  <text x="44" y="244" text-anchor="middle" font-size="12" font-weight="800" fill="#fffdf7">2</text>
+  <text x="66" y="244" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Map → array de pares</text>
+  <text x="320" y="244" text-anchor="start" font-size="13" font-weight="600" fill="#334155" font-family="ui-monospace, Menlo, monospace">[...mapa]  o  Array.from(mapa)</text>
+  <circle cx="44" cy="265" r="10" fill="#4d290b"/>
+  <text x="44" y="270" text-anchor="middle" font-size="12" font-weight="800" fill="#fffdf7">3</text>
+  <text x="66" y="270" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Map → objeto</text>
+  <text x="320" y="270" text-anchor="start" font-size="13" font-weight="600" fill="#334155" font-family="ui-monospace, Menlo, monospace">Object.fromEntries(mapa)</text>
+  <circle cx="44" cy="291" r="10" fill="#4d290b"/>
+  <text x="44" y="296" text-anchor="middle" font-size="12" font-weight="800" fill="#fffdf7">4</text>
+  <text x="66" y="296" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Objeto → Map</text>
+  <text x="320" y="296" text-anchor="start" font-size="13" font-weight="600" fill="#334155" font-family="ui-monospace, Menlo, monospace">new Map(Object.entries(objeto))</text>
+  <rect x="20" y="340" width="820" height="74" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="430" y="368" text-anchor="middle" font-size="15" font-weight="800" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">JSON.stringify(mapa) → {}</text>
+  <text x="430" y="392" text-anchor="middle" font-size="12" font-weight="600" fill="#7f1d1d">Se convierte antes: JSON.stringify([...mapa]). Al pasar a objeto, las claves que no son texto se vuelven texto.</text>
+</svg>
