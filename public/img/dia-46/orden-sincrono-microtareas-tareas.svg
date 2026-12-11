@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Orden de ejecución: síncrono, microtareas y tareas</title>
+  <desc id="d">Con este código, primero se ejecuta todo el código síncrono, líneas 1 y 2. Después se ejecutan las microtareas por orden de llegada: la de queueMicrotask, línea 3, y la promesa, línea 4. Por último se ejecuta la tarea del temporizador de 0 milisegundos, línea 5. Aunque el temporizador se escribió antes que las microtareas, se ejecuta después.</desc>
+  <rect width="860" height="400" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">setTimeout con 0 ms se ejecuta el último</text>
+  <rect x="20" y="56" width="262" height="200" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="151" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">1.º  Código síncrono</text>
+  <rect x="40" y="108" width="222" height="40" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="151" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">1. código síncrono</text>
+  <rect x="40" y="160" width="222" height="40" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="151" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">2. fin del código síncrono</text>
+  <text x="151" y="238" text-anchor="middle" font-size="12" font-weight="500" fill="#1e3a8a">la pila de llamadas</text>
+  <rect x="299" y="56" width="262" height="200" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="430" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#14532d">2.º  Microtareas</text>
+  <rect x="319" y="108" width="222" height="40" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="430" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">3. queueMicrotask</text>
+  <rect x="319" y="160" width="222" height="40" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="430" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">4. Promise.then</text>
+  <text x="430" y="238" text-anchor="middle" font-size="12" font-weight="500" fill="#14532d">todas, por orden de llegada</text>
+  <rect x="578" y="56" width="262" height="200" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="709" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#78350f">3.º  Tareas</text>
+  <rect x="598" y="108" width="222" height="40" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+  <text x="709" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">5. setTimeout(fn, 0)</text>
+  <text x="709" y="238" text-anchor="middle" font-size="12" font-weight="500" fill="#78350f">una por cada vuelta del bucle</text>
+  <path d="M284 156 L298 156" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M289.2 160.8 L298 156 L289.2 151.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M563 156 L577 156" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M568.2 160.8 L577 156 L568.2 151.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="20" y="276" width="820" height="104" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="36" y="306" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">setTimeout(() => console.log("5"), 0);          // se escribe primero, y se ejecuta el último</text>
+  <text x="36" y="330" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">queueMicrotask(() => console.log("3"));</text>
+  <text x="36" y="354" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">Promise.resolve().then(() => console.log("4"));</text>
+</svg>

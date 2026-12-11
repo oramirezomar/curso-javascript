@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Pila LIFO y cola FIFO</title>
+  <desc id="d">La pila de llamadas es LIFO: la última función que entra es la primera que sale, y tanto la entrada como la salida ocurren por arriba. Con a que llama a b, que llama a c, la pila crece a, a b, a b c, y sale primero c, después b y después a. Una cola es FIFO: la primera tarea que entra es la primera que sale; las tareas entran por el final y salen por el principio, en el orden en que llegaron. La pila de llamadas es una pila, y las colas de tareas y de microtareas son colas.</desc>
+  <rect width="860" height="420" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Dos estructuras: la pila y la cola</text>
+  <rect x="20" y="56" width="400" height="270" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="17" font-weight="800" fill="#1e3a8a">Pila: LIFO</text>
+  <text x="220" y="106" text-anchor="middle" font-size="12.5" font-weight="500" fill="#1e3a8a">el último en entrar es el primero en salir</text>
+  <rect x="150" y="168" width="120" height="38" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="210" y="193" text-anchor="middle" font-size="15" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">c()</text>
+  <rect x="150" y="212" width="120" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="210" y="237" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">b()</text>
+  <rect x="150" y="256" width="120" height="38" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="210" y="281" text-anchor="middle" font-size="15" font-weight="800" fill="#475569" font-family="ui-monospace, Menlo, monospace">a()</text>
+  <text x="110" y="132" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">entra</text>
+  <path d="M110 140 L110 176" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <path d="M105.2 167.2 L110 176 L114.8 167.2" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <text x="310" y="132" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">sale</text>
+  <path d="M310 176 L310 140" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <path d="M314.8 148.8 L310 140 L305.2 148.8" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <text x="220" y="316" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">entra y sale siempre por arriba</text>
+  <rect x="440" y="56" width="400" height="270" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="640" y="86" text-anchor="middle" font-size="17" font-weight="800" fill="#78350f">Cola: FIFO</text>
+  <text x="640" y="106" text-anchor="middle" font-size="12.5" font-weight="500" fill="#78350f">el primero en entrar es el primero en salir</text>
+  <rect x="464" y="160" width="104" height="52" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+  <text x="516" y="192" text-anchor="middle" font-size="13.5" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">tarea 1</text>
+  <rect x="582" y="160" width="104" height="52" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+  <text x="634" y="192" text-anchor="middle" font-size="13.5" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">tarea 2</text>
+  <rect x="700" y="160" width="104" height="52" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+  <text x="752" y="192" text-anchor="middle" font-size="13.5" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">tarea 3</text>
+  <path d="M516 264 L516 222" stroke="#d97706" stroke-width="3" fill="none"/>
+  <path d="M520.8 230.8 L516 222 L511.2 230.8" stroke="#d97706" stroke-width="3" fill="none"/>
+  <text x="516" y="284" text-anchor="middle" font-size="12" font-weight="700" fill="#78350f">sale por el principio</text>
+  <path d="M752 264 L752 222" stroke="#d97706" stroke-width="3" fill="none"/>
+  <path d="M756.8 230.8 L752 222 L747.2 230.8" stroke="#d97706" stroke-width="3" fill="none"/>
+  <text x="752" y="284" text-anchor="middle" font-size="12" font-weight="700" fill="#78350f">entra por el final</text>
+  <text x="640" y="312" text-anchor="middle" font-size="12.5" font-weight="700" fill="#78350f">se atienden en el orden en que llegaron</text>
+  <rect x="20" y="344" width="820" height="58" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="430" y="370" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2937">El hilo ejecuta lo que está arriba de la pila. Las colas esperan a que la pila quede vacía.</text>
+  <text x="430" y="390" text-anchor="middle" font-size="12.5" font-weight="500" fill="#475569">Las colas de tareas y microtareas son FIFO.</text>
+</svg>

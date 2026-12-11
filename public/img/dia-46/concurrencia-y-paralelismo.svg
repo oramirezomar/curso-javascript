@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Concurrencia y paralelismo</title>
+  <desc id="d">Concurrencia: varias tareas avanzan en el mismo periodo de tiempo, pero no a la vez. Un solo trabajador alterna entre la tarea A y la tarea B por turnos. Paralelismo: varias tareas se ejecutan en el mismo instante, con varios trabajadores, uno para A y otro para B. El hilo de JavaScript es uno solo, así que su código es concurrente pero no paralelo; la espera de la red y de los temporizadores sí ocurre fuera de ese hilo. Para ejecutar código JavaScript en paralelo existen los Web Workers y, en Node.js, los worker threads.</desc>
+  <rect width="860" height="400" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Concurrencia no es paralelismo</text>
+  <rect x="20" y="56" width="400" height="230" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="17" font-weight="800" fill="#1e3a8a">Concurrencia</text>
+  <text x="220" y="106" text-anchor="middle" font-size="12.5" font-weight="500" fill="#1e3a8a">un trabajador alterna entre tareas</text>
+  <text x="40" y="150" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">hilo</text>
+  <rect x="90" y="128" width="56" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="118" y="152" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">A</text>
+  <rect x="150" y="128" width="56" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="178" y="152" text-anchor="middle" font-size="14" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">B</text>
+  <rect x="210" y="128" width="56" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="238" y="152" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">A</text>
+  <rect x="270" y="128" width="56" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="298" y="152" text-anchor="middle" font-size="14" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">B</text>
+  <rect x="330" y="128" width="56" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="358" y="152" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">A</text>
+  <text x="220" y="200" text-anchor="middle" font-size="12.5" font-weight="500" fill="#1e3a8a">A y B avanzan en el mismo periodo,</text>
+  <text x="220" y="220" text-anchor="middle" font-size="12.5" font-weight="500" fill="#1e3a8a">pero no en el mismo instante.</text>
+  <text x="220" y="260" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">Así funciona el código de JavaScript</text>
+  <rect x="440" y="56" width="400" height="230" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="640" y="86" text-anchor="middle" font-size="17" font-weight="800" fill="#14532d">Paralelismo</text>
+  <text x="640" y="106" text-anchor="middle" font-size="12.5" font-weight="500" fill="#14532d">varios trabajadores a la vez</text>
+  <text x="460" y="138" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">hilo 1</text>
+  <text x="460" y="184" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">hilo 2</text>
+  <rect x="520" y="118" width="300" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="670" y="140" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">A</text>
+  <rect x="520" y="164" width="300" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="670" y="186" text-anchor="middle" font-size="14" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">B</text>
+  <text x="640" y="226" text-anchor="middle" font-size="12.5" font-weight="500" fill="#14532d">A y B se ejecutan en el mismo instante.</text>
+  <text x="640" y="260" text-anchor="middle" font-size="13" font-weight="800" fill="#14532d">Web Workers, o worker threads en Node.js</text>
+  <rect x="20" y="306" width="820" height="70" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="430" y="334" text-anchor="middle" font-size="13.5" font-weight="800" fill="#7c2d12">El hilo de JavaScript es uno solo: ejecuta una cosa a la vez.</text>
+  <text x="430" y="358" text-anchor="middle" font-size="12.5" font-weight="500" fill="#7c2d12">Pero la espera de la red o de un temporizador ocurre fuera de ese hilo, y por eso no lo bloquea.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Bloqueante frente a no bloqueante</title>
+  <desc id="d">Con una operación bloqueante, el hilo espera 200 milisegundos sin hacer nada más, recibe los datos y después sigue trabajando. Con una operación no bloqueante, el hilo pide los datos y sigue trabajando en el acto; los datos llegan 200 milisegundos más tarde, como un callback en la cola de tareas, y se ejecuta cuando el hilo está libre.</desc>
+  <rect width="860" height="400" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">¿El hilo espera, o sigue trabajando?</text>
+  <rect x="20" y="56" width="820" height="150" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="36" y="84" text-anchor="start" font-size="14.5" font-weight="800" fill="#7f1d1d">Bloqueante: el hilo espera</text>
+  <rect x="60.0" y="104" width="440.00000000000006" height="40" rx="8" fill="#b91c1c"/>
+  <text x="280.0" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">esperando… 200 ms</text>
+  <rect x="500.00000000000006" y="104" width="286.0" height="40" rx="8" fill="#16a34a"/>
+  <text x="643.0" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">recibe y sigue</text>
+  <text x="36" y="176" text-anchor="start" font-size="12.5" font-weight="500" fill="#7f1d1d">Mientras espera, no se atiende nada más: ni otros temporizadores, ni clics.</text>
+  <rect x="20" y="226" width="820" height="150" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="36" y="254" text-anchor="start" font-size="14.5" font-weight="800" fill="#14532d">No bloqueante: el hilo pide y sigue</text>
+  <rect x="60.0" y="274" width="44.0" height="40" rx="8" fill="#2563eb"/>
+  <text x="82.0" y="339" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a">pide</text>
+  <rect x="104.0" y="274" width="396.00000000000006" height="40" rx="8" fill="#16a34a"/>
+  <text x="302.0" y="300" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">sigue trabajando</text>
+  <rect x="500.00000000000006" y="274" width="286.0" height="40" rx="8" fill="#d97706"/>
+  <text x="643.0" y="300" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">callback: llegaron</text>
+  <text x="36" y="360" text-anchor="start" font-size="12.5" font-weight="500" fill="#14532d">Los datos llegan después, como un callback en la cola de tareas.</text>
+</svg>

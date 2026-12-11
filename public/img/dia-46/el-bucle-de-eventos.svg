@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">El bucle de eventos</title>
+  <desc id="d">El código se ejecuta en la pila de llamadas. Cuando pide algo al entorno, como un temporizador, una petición de red o un evento, el entorno lo hace fuera del hilo de JavaScript, y al terminar deja un callback en una cola. Hay dos colas: la de microtareas, con las promesas y queueMicrotask, y la de tareas, con los temporizadores y los eventos. El bucle de eventos espera a que la pila esté vacía, vacía todas las microtareas, y después toma una tarea y la ejecuta en la pila. Y repite.</desc>
+  <rect width="860" height="470" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Cómo se ejecuta el código asíncrono</text>
+  <rect x="20" y="60" width="200" height="250" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="120" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">Pila de llamadas</text>
+  <text x="120" y="106" text-anchor="middle" font-size="12" font-weight="500" fill="#1e3a8a">(call stack, LIFO)</text>
+  <rect x="40" y="124" width="160" height="36" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="120" y="148" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">c()</text>
+  <rect x="40" y="168" width="160" height="36" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="120" y="192" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">b()</text>
+  <rect x="40" y="212" width="160" height="36" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="120" y="236" text-anchor="middle" font-size="14" font-weight="800" fill="#475569" font-family="ui-monospace, Menlo, monospace">a()</text>
+  <text x="120" y="276" text-anchor="middle" font-size="12" font-weight="500" fill="#1e3a8a">ejecuta lo de arriba</text>
+  <rect x="300" y="60" width="260" height="88" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="430" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#4c1d95">APIs del entorno</text>
+  <text x="430" y="112" text-anchor="middle" font-size="12.5" font-weight="500" fill="#4c1d95">temporizadores, red, eventos</text>
+  <text x="430" y="130" text-anchor="middle" font-size="12" font-weight="500" fill="#4c1d95">trabajan fuera del hilo de JavaScript</text>
+  <rect x="300" y="178" width="260" height="56" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="430" y="203" text-anchor="middle" font-size="14.5" font-weight="800" fill="#14532d">Cola de microtareas</text>
+  <text x="430" y="222" text-anchor="middle" font-size="12" font-weight="500" fill="#14532d">promesas, queueMicrotask</text>
+  <rect x="300" y="254" width="260" height="56" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="430" y="279" text-anchor="middle" font-size="14.5" font-weight="800" fill="#78350f">Cola de tareas</text>
+  <text x="430" y="298" text-anchor="middle" font-size="12" font-weight="500" fill="#78350f">temporizadores, eventos (FIFO)</text>
+  <path d="M220 104 L298 104" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M289.2 108.8 L298 104 L289.2 99.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <text x="259" y="94" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4d290b">pide</text>
+  <path d="M430 150 L430 176" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M425.2 167.2 L430 176 L434.8 167.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <text x="442" y="168" text-anchor="start" font-size="11.5" font-weight="700" fill="#4d290b">al terminar</text>
+  <circle cx="710" cy="200" r="70" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="710" y="196" text-anchor="middle" font-size="15" font-weight="800" fill="#7c2d12">Bucle de</text>
+  <text x="710" y="216" text-anchor="middle" font-size="15" font-weight="800" fill="#7c2d12">eventos</text>
+  <path d="M562 206 L638 206" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M629.2 210.8 L638 206 L629.2 201.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M562 282 L656 236" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M650.2 244.2 L656 236 L646.0 235.6" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M710 272 L710 330" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M710 330 L120 330" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M120 330 L120 312" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M124.8 320.8 L120 312 L115.2 320.8" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <text x="430" y="322" text-anchor="middle" font-size="12" font-weight="700" fill="#4d290b">cuando la pila está vacía, pasa un callback a la pila</text>
+  <rect x="20" y="352" width="820" height="100" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="36" y="378" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2937">1  El hilo ejecuta el código hasta dejar la pila vacía.</text>
+  <text x="36" y="402" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2937">2  Vacía todas las microtareas.</text>
+  <text x="36" y="426" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2937">3  Toma una tarea de la cola y la ejecuta. Después vuelve al paso 2.</text>
+</svg>
