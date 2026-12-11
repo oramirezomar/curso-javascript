@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 444" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Cuatro usos de WeakMap y WeakSet</title>
+  <desc id="d">Cuatro tarjetas: datos escondidos por objeto con un WeakMap, caché por objeto con un WeakMap, evitar bucles en referencias circulares con un WeakSet, y hacer algo una sola vez por objeto con un WeakSet.</desc>
+  <rect width="860" height="444" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Cuatro usos de WeakMap y WeakSet</text>
+  <rect x="20" y="56" width="400" height="174" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="220" y="88" text-anchor="middle" font-size="14" font-weight="800" fill="#7c2d12">1 · Datos escondidos por objeto</text>
+  <rect x="40" y="108" width="360" height="62" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="54" y="133" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">privados.set(this, { saldo })</text>
+  <text x="54" y="156" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">privados.get(this).saldo</text>
+  <rect x="170" y="184" width="100" height="30" rx="15" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+  <text x="220" y="204" text-anchor="middle" font-size="13" font-weight="800" fill="#7c2d12">WeakMap</text>
+  <rect x="440" y="56" width="400" height="174" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="640" y="88" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">2 · Caché por objeto</text>
+  <rect x="460" y="108" width="360" height="62" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="474" y="133" text-anchor="start" font-size="12" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">if (cache.has(obj)) return cache.get(obj)</text>
+  <text x="474" y="156" text-anchor="start" font-size="12" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">cache.set(obj, resultado)</text>
+  <rect x="590" y="184" width="100" height="30" rx="15" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <text x="640" y="204" text-anchor="middle" font-size="13" font-weight="800" fill="#14532d">WeakMap</text>
+  <rect x="20" y="250" width="400" height="174" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="220" y="282" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a">3 · Evitar bucles en referencias circulares</text>
+  <rect x="40" y="302" width="360" height="62" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="54" y="327" text-anchor="start" font-size="12" font-weight="600" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">if (vistos.has(nodo)) return</text>
+  <text x="54" y="350" text-anchor="start" font-size="12" font-weight="600" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">vistos.add(nodo)</text>
+  <rect x="170" y="378" width="100" height="30" rx="15" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="220" y="398" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">WeakSet</text>
+  <rect x="440" y="250" width="400" height="174" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="640" y="282" text-anchor="middle" font-size="14" font-weight="800" fill="#4c1d95">4 · Hacer algo una sola vez por objeto</text>
+  <rect x="460" y="302" width="360" height="62" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="474" y="327" text-anchor="start" font-size="12" font-weight="600" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">if (hechos.has(obj)) return</text>
+  <text x="474" y="350" text-anchor="start" font-size="12" font-weight="600" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">hechos.add(obj)</text>
+  <rect x="590" y="378" width="100" height="30" rx="15" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="640" y="398" text-anchor="middle" font-size="13" font-weight="800" fill="#4c1d95">WeakSet</text>
+</svg>

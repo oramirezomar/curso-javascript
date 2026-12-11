@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 482" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Set y Map frente a WeakSet y WeakMap</title>
+  <desc id="d">Tabla que compara Set y Map con WeakSet y WeakMap: qué guardan, si retienen a los objetos, size, recorridos, clear, creación, métodos y para qué sirven.</desc>
+  <rect width="860" height="482" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Set y Map frente a WeakSet y WeakMap</text>
+  <rect x="20" y="56" width="820" height="40" rx="10" fill="#4d290b" stroke="#4d290b" stroke-width="1"/>
+  <text x="36" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">Aspecto</text>
+  <text x="290" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">Set y Map</text>
+  <text x="570" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">WeakSet y WeakMap</text>
+  <rect x="20" y="104" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="278" y="108" width="280" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="108" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="34" y="130" text-anchor="start" font-size="12" font-weight="700" fill="#4d290b">Qué guarda</text>
+  <text x="288" y="130" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">Cualquier valor</text>
+  <text x="576" y="130" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">Solo objetos o símbolos no registrados</text>
+  <rect x="20" y="150" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="278" y="154" width="280" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="154" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="34" y="176" text-anchor="start" font-size="12" font-weight="700" fill="#4d290b">Retiene a los objetos</text>
+  <text x="288" y="176" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">Sí, con referencia fuerte</text>
+  <text x="576" y="176" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">No, con referencia débil</text>
+  <rect x="20" y="196" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="278" y="200" width="280" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="200" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="34" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#4d290b">size</text>
+  <text x="288" y="222" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">Sí</text>
+  <text x="576" y="222" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">No existe</text>
+  <rect x="20" y="242" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="278" y="246" width="280" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="246" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="34" y="268" text-anchor="start" font-size="12" font-weight="700" fill="#4d290b">Recorrer: for...of, forEach, keys</text>
+  <text x="288" y="268" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">Sí</text>
+  <text x="576" y="268" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">No: no son iterables</text>
+  <rect x="20" y="288" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="278" y="292" width="280" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="292" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="34" y="314" text-anchor="start" font-size="12" font-weight="700" fill="#4d290b">clear()</text>
+  <text x="288" y="314" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">Sí</text>
+  <text x="576" y="314" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">No existe</text>
+  <rect x="20" y="334" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="278" y="338" width="280" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="338" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="34" y="360" text-anchor="start" font-size="12" font-weight="700" fill="#4d290b">Crear con valores</text>
+  <text x="288" y="360" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">new Set(lista), new Map(pares)</text>
+  <text x="576" y="360" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">Igual, pero con objetos</text>
+  <rect x="20" y="380" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="278" y="384" width="280" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="384" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="34" y="406" text-anchor="start" font-size="12" font-weight="700" fill="#4d290b">Métodos</text>
+  <text x="288" y="406" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">add, has, delete, get, set...</text>
+  <text x="576" y="406" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">add o set, has, delete, get</text>
+  <rect x="20" y="426" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="278" y="430" width="280" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="430" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="34" y="452" text-anchor="start" font-size="12" font-weight="700" fill="#4d290b">Para qué sirve</text>
+  <text x="288" y="452" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">Colecciones que se recorren</text>
+  <text x="576" y="452" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">Datos asociados a objetos</text>
+</svg>

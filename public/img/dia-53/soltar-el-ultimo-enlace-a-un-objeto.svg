@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 422" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Qué pasa cuando se suelta el último enlace a un objeto</title>
+  <desc id="d">Tres pasos. Primero, el objeto tiene una variable y una entrada débil. Segundo, al asignar null a la variable, solo el WeakMap lo referencia y el objeto es candidato a ser liberado, aunque puede seguir en memoria. Tercero, cuando el recolector de basura decide actuar y libera el objeto, su entrada desaparece. El momento exacto no se puede observar ni forzar desde el código.</desc>
+  <rect width="860" height="422" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Qué pasa cuando se suelta el último enlace</text>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4d290b"/></marker></defs>
+  <rect x="20" y="56" width="250" height="250" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="145" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#14532d">1 · Antes</text>
+  <text x="38" y="122" text-anchor="start" font-size="12" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">let valor = { id: 1 };</text>
+  <text x="38" y="146" text-anchor="start" font-size="12" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">mapa.set(valor, "dato");</text>
+  <text x="38" y="170" text-anchor="start" font-size="12" font-weight="500" fill="#14532d"></text>
+  <text x="38" y="194" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">El objeto tiene una variable</text>
+  <text x="38" y="218" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">y una entrada débil.</text>
+  <rect x="305" y="56" width="250" height="250" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="430" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#7c2d12">2 · valor = null</text>
+  <text x="323" y="122" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">Ya nadie, salvo el</text>
+  <text x="323" y="146" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">WeakMap, lo referencia.</text>
+  <text x="323" y="170" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12"></text>
+  <text x="323" y="194" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">El objeto es candidato a</text>
+  <text x="323" y="218" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">ser liberado. Todavía puede</text>
+  <text x="323" y="242" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">seguir en memoria.</text>
+  <rect x="590" y="56" width="250" height="250" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="715" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">3 · Más tarde</text>
+  <text x="608" y="122" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a">El recolector de basura</text>
+  <text x="608" y="146" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a">decide cuándo actúa.</text>
+  <text x="608" y="170" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a"></text>
+  <text x="608" y="194" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a">Cuando libera el objeto,</text>
+  <text x="608" y="218" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a">su entrada desaparece.</text>
+  <path d="M 274 180 L 302 180" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <path d="M 559 180 L 587 180" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <rect x="20" y="326" width="820" height="76" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="430" y="356" text-anchor="middle" font-size="14" font-weight="800" fill="#7f1d1d">El momento exacto no se puede observar ni forzar desde el código.</text>
+  <text x="430" y="380" text-anchor="middle" font-size="13" font-weight="600" fill="#7f1d1d">Por eso no hay size, ni recorrido, ni clear: darían resultados distintos según el recolector.</text>
+</svg>
