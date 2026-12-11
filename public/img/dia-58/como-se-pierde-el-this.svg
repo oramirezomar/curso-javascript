@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 378" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Cómo se pierde el this y tres formas de arreglarlo</title>
+  <desc id="d">Llamado como método, persona.saludar usa persona como this. Si el método se saca del objeto y se guarda en una variable, o se pasa como callback, deja de tenerlo. Tres arreglos: bind, una función flecha que llame al método, o un campo con función flecha en una clase.</desc>
+  <rect width="860" height="378" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Cómo se pierde el this, y tres formas de arreglarlo</text>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4d290b"/></marker></defs>
+  <rect x="20" y="56" width="400" height="124" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="220" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">Llamada como método</text>
+  <text x="40" y="116" text-anchor="start" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">persona.saludar()</text>
+  <text x="40" y="144" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">this es persona → "Hola, soy Mariana"</text>
+  <rect x="440" y="56" width="400" height="124" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="640" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="#7f1d1d">Método sacado del objeto</text>
+  <text x="460" y="112" text-anchor="start" font-size="13" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">const f = persona.saludar;</text>
+  <text x="460" y="134" text-anchor="start" font-size="13" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">f();</text>
+  <text x="460" y="156" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">this ya no es persona</text>
+  <text x="430" y="208" text-anchor="middle" font-size="12" font-weight="700" fill="#4d290b">También ocurre al pasar el método como callback: setTimeout(persona.saludar), forEach(persona.saludar)</text>
+  <rect x="20" y="228" width="260" height="130" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="150" y="258" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">bind</text>
+  <rect x="32" y="272" width="236" height="36" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="150" y="295" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">persona.saludar.bind(persona)</text>
+  <text x="150" y="336" text-anchor="middle" font-size="11" font-weight="600" fill="#1e3a8a">Crea una función con this fijo</text>
+  <rect x="300" y="228" width="260" height="130" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="430" y="258" text-anchor="middle" font-size="15" font-weight="800" fill="#7c2d12">Flecha</text>
+  <rect x="312" y="272" width="236" height="36" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="430" y="295" text-anchor="middle" font-size="11" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">() =&gt; persona.saludar()</text>
+  <text x="430" y="336" text-anchor="middle" font-size="11" font-weight="600" fill="#7c2d12">Llama al método como método</text>
+  <rect x="580" y="228" width="260" height="130" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="710" y="258" text-anchor="middle" font-size="15" font-weight="800" fill="#4c1d95">Campo flecha</text>
+  <rect x="592" y="272" width="236" height="36" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="710" y="295" text-anchor="middle" font-size="11" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">saludar = () =&gt; { … }</text>
+  <text x="710" y="336" text-anchor="middle" font-size="11" font-weight="600" fill="#4c1d95">En una clase: this fijo en la instancia</text>
+</svg>

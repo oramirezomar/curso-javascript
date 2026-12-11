@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">El valor de this en cada entorno</title>
+  <desc id="d">En un script clásico del navegador, this es el objeto global. En un módulo ES, es undefined. En un módulo CommonJS de Node.js, es module.exports. Dentro de una función normal llamada suelta, es el objeto global en modo normal y undefined en modo estricto. El cuerpo de una clase siempre es estricto. Una función flecha usa el this del nivel superior donde está.</desc>
+  <rect width="860" height="480" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">El this en cada entorno</text>
+  <rect x="20" y="56" width="820" height="40" rx="10" fill="#4d290b" stroke="#4d290b" stroke-width="1"/>
+  <text x="36" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Dónde está el código</text>
+  <text x="440" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Valor de this</text>
+  <rect x="20" y="104" width="820" height="46" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="36" y="133" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Script clásico en el navegador</text>
+  <text x="440" y="133" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">globalThis (window)</text>
+  <rect x="20" y="158" width="820" height="46" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="36" y="187" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Módulo ES (type="module")</text>
+  <text x="440" y="187" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">undefined</text>
+  <rect x="20" y="212" width="820" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="36" y="241" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Módulo CommonJS de Node.js</text>
+  <text x="440" y="241" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">module.exports, un objeto vacío al inicio</text>
+  <rect x="20" y="266" width="820" height="46" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="36" y="295" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Dentro de una función normal, llamada suelta</text>
+  <text x="440" y="295" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">globalThis en modo normal, undefined en estricto</text>
+  <rect x="20" y="320" width="820" height="46" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="36" y="349" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Dentro del cuerpo de una clase</text>
+  <text x="440" y="349" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">Siempre modo estricto: undefined si se pierde</text>
+  <rect x="20" y="374" width="820" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8"/>
+  <text x="36" y="403" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Una función flecha en el nivel superior</text>
+  <text x="440" y="403" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El this del nivel superior donde está</text>
+  <rect x="20" y="432" width="820" height="36" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <text x="430" y="456" text-anchor="middle" font-size="12" font-weight="800" fill="#334155">En un módulo, this ya no es el objeto global: se usa globalThis para llegar a él.</text>
+</svg>

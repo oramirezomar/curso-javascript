@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">El valor de this depende de cómo se llama la función</title>
+  <desc id="d">Una llamada suelta da undefined en modo estricto y el objeto global en modo normal. Como método, el objeto antes del punto. Con new, el objeto nuevo. Con call, apply o bind, el valor indicado. Una función flecha usa el this del lugar donde se escribió. Un callback lo decide quien lo llama. No importa dónde se escribió la función, salvo en las flechas.</desc>
+  <rect width="860" height="520" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">El valor de this depende de cómo se llama la función</text>
+  <rect x="20" y="56" width="820" height="40" rx="10" fill="#4d290b" stroke="#4d290b" stroke-width="1"/>
+  <text x="36" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Cómo se llama</text>
+  <text x="280" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Tipo</text>
+  <text x="420" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Valor de this</text>
+  <rect x="20" y="104" width="820" height="44" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="36" y="132" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">funcion()</text>
+  <text x="280" y="132" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Llamada suelta</text>
+  <text x="420" y="132" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">undefined en modo estricto. El objeto global en modo normal</text>
+  <rect x="20" y="156" width="820" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="36" y="184" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">objeto.metodo()</text>
+  <text x="280" y="184" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Como método</text>
+  <text x="420" y="184" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El objeto que está antes del punto</text>
+  <rect x="20" y="208" width="820" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="36" y="236" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">new Constructor()</text>
+  <text x="280" y="236" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Con new</text>
+  <text x="420" y="236" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El objeto nuevo que se está creando</text>
+  <rect x="20" y="260" width="820" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="36" y="288" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">f.call(x)  f.apply(x)</text>
+  <text x="280" y="288" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Explícito</text>
+  <text x="420" y="288" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El valor x que se indica</text>
+  <rect x="20" y="312" width="820" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="36" y="340" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">f.bind(x)()</text>
+  <text x="280" y="340" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Enlazada</text>
+  <text x="420" y="340" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">Siempre x, aunque se llame como método</text>
+  <rect x="20" y="364" width="820" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="36" y="392" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">() =&gt; { ... }</text>
+  <text x="280" y="392" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Función flecha</text>
+  <text x="420" y="392" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El this del lugar donde se escribió. No cambia</text>
+  <rect x="20" y="416" width="820" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8"/>
+  <text x="36" y="444" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">lista.forEach(f)</text>
+  <text x="280" y="444" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937">Como callback</text>
+  <text x="420" y="444" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">Lo decide quien llama. Casi siempre undefined</text>
+  <rect x="20" y="472" width="820" height="36" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <text x="430" y="496" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">No importa dónde se escribió la función, salvo en las flechas.</text>
+</svg>
