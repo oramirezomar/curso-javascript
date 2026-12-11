@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 376" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Un generador se pausa en cada yield</title>
+  <desc id="d">Un generador con tres yield entre mensajes. La primera llamada a next ejecuta hasta el primer yield y se pausa. La segunda sigue desde ahí hasta el segundo. La tercera hasta el tercero. La cuarta ejecuta lo que queda y termina con done en true.</desc>
+  <rect width="860" height="376" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Un generador se pausa en cada yield</text>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4d290b"/></marker></defs>
+  <rect x="20" y="56" width="380" height="300" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2.5"/>
+  <text x="36" y="82" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b" font-family="ui-monospace, Menlo, monospace">function* mensajes() {</text>
+  <text x="40" y="112" text-anchor="start" font-size="13" font-weight="500" fill="#334155" font-family="ui-monospace, Menlo, monospace">  console.log("empieza");</text>
+  <rect x="30" y="124" width="360" height="26" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="40" y="142" text-anchor="start" font-size="13" font-weight="700" fill="#b45309" font-family="ui-monospace, Menlo, monospace">  yield "hola 1";</text>
+  <text x="40" y="172" text-anchor="start" font-size="13" font-weight="500" fill="#334155" font-family="ui-monospace, Menlo, monospace">  console.log("sigue 1");</text>
+  <rect x="30" y="184" width="360" height="26" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="40" y="202" text-anchor="start" font-size="13" font-weight="700" fill="#b45309" font-family="ui-monospace, Menlo, monospace">  yield "hola 2";</text>
+  <text x="40" y="232" text-anchor="start" font-size="13" font-weight="500" fill="#334155" font-family="ui-monospace, Menlo, monospace">  console.log("sigue 2");</text>
+  <rect x="30" y="244" width="360" height="26" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="40" y="262" text-anchor="start" font-size="13" font-weight="700" fill="#b45309" font-family="ui-monospace, Menlo, monospace">  yield "hola 3";</text>
+  <text x="40" y="292" text-anchor="start" font-size="13" font-weight="500" fill="#334155" font-family="ui-monospace, Menlo, monospace">  console.log("no hay más");</text>
+  <text x="36" y="322" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b" font-family="ui-monospace, Menlo, monospace">}</text>
+  <rect x="450" y="56" width="390" height="66" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="466" y="84" text-anchor="start" font-size="14" font-weight="800" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">next() 1</text>
+  <text x="466" y="108" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">empieza → pausa en hola 1</text>
+  <path d="M 446 89 L 404 136" stroke="#16a34a" stroke-width="2.4" fill="none" stroke-dasharray="7 6" marker-end="url(#ah)"/>
+  <rect x="450" y="132" width="390" height="66" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="466" y="160" text-anchor="start" font-size="14" font-weight="800" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">next() 2</text>
+  <text x="466" y="184" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">sigue 1 → pausa en hola 2</text>
+  <path d="M 446 165 L 404 196" stroke="#2563eb" stroke-width="2.4" fill="none" stroke-dasharray="7 6" marker-end="url(#ah)"/>
+  <rect x="450" y="208" width="390" height="66" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="466" y="236" text-anchor="start" font-size="14" font-weight="800" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">next() 3</text>
+  <text x="466" y="260" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">sigue 2 → pausa en hola 3</text>
+  <path d="M 446 241 L 404 256" stroke="#7c3aed" stroke-width="2.4" fill="none" stroke-dasharray="7 6" marker-end="url(#ah)"/>
+  <rect x="450" y="284" width="390" height="66" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="466" y="312" text-anchor="start" font-size="14" font-weight="800" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">next() 4</text>
+  <text x="466" y="336" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">no hay más → termina, done: true</text>
+  <path d="M 446 317 L 404 286" stroke="#b91c1c" stroke-width="2.4" fill="none" stroke-dasharray="7 6" marker-end="url(#ah)"/>
+</svg>

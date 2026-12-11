@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 416" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">El mismo iterable escrito a mano y con un generador</title>
+  <desc id="d">A la izquierda, un iterable escrito con un iterador a mano, con doce líneas, una variable local y un método next. A la derecha, el mismo iterable escrito con un generador, con seis líneas y un yield. El generador guarda solo dónde va y construye el objeto con next automáticamente.</desc>
+  <rect width="860" height="416" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">El mismo iterable, escrito a mano y con un generador</text>
+  <rect x="20" y="56" width="420" height="340" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="230" y="86" text-anchor="middle" font-size="15" font-weight="800" fill="#7c2d12">Con un iterador a mano</text>
+  <text x="40" y="116" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">[Symbol.iterator]() {</text>
+  <text x="40" y="138" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">  let n = this.desde;</text>
+  <text x="40" y="160" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">  const hasta = this.hasta;</text>
+  <text x="40" y="182" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">  return {</text>
+  <text x="40" y="204" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">    next() {</text>
+  <text x="40" y="226" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">      return n &lt;= hasta</text>
+  <text x="40" y="248" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">        ? { value: n++, done: false }</text>
+  <text x="40" y="270" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">        : { value: undefined,</text>
+  <text x="40" y="292" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">            done: true };</text>
+  <text x="40" y="314" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">    },</text>
+  <text x="40" y="336" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">  };</text>
+  <text x="40" y="358" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">}</text>
+  <rect x="460" y="56" width="380" height="340" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="650" y="86" text-anchor="middle" font-size="15" font-weight="800" fill="#14532d">Con un generador</text>
+  <text x="480" y="116" text-anchor="start" font-size="13" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">*[Symbol.iterator]() {</text>
+  <text x="480" y="140" text-anchor="start" font-size="13" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">  for (let n = this.desde;</text>
+  <text x="480" y="164" text-anchor="start" font-size="13" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">       n &lt;= this.hasta; n++) {</text>
+  <text x="480" y="188" text-anchor="start" font-size="13" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">    yield n;</text>
+  <text x="480" y="212" text-anchor="start" font-size="13" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">  }</text>
+  <text x="480" y="236" text-anchor="start" font-size="13" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">}</text>
+  <rect x="480" y="280" width="340" height="90" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="650" y="308" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d">El generador guarda por sí solo</text>
+  <text x="650" y="330" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d">dónde va, y construye el objeto</text>
+  <text x="650" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d">con next() de forma automática.</text>
+</svg>

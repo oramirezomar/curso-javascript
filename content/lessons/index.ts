@@ -61,6 +61,7 @@ import { day51 } from "./day-51";
 import { day52 } from "./day-52";
 import { day53 } from "./day-53";
 import { day54 } from "./day-54";
+import { day55 } from "./day-55";
 
 export const sections: CourseSection[] = [
   { title: "Introducción y contexto", dayRange: [1, 2], icon: "🧭" },
@@ -75,10 +76,10 @@ export const sections: CourseSection[] = [
   { title: "Herramientas del lenguaje", dayRange: [30, 34], icon: "🛠️" },
   { title: "Ejercicios de lógica", dayRange: [35, 44], icon: "🧩" },
   { title: "Programación asíncrona", dayRange: [45, 49], icon: "⏳" },
-  { title: "Nuevos tipos de datos", dayRange: [50, 54], icon: "🔑" },
+  { title: "Nuevos tipos de datos", dayRange: [50, 55], icon: "🔑" },
 ];
 
-export const lessons: Lesson[] = [day01, day02, day03, day04, day05, day06, day07, day08, day09, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day27, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54];
+export const lessons: Lesson[] = [day01, day02, day03, day04, day05, day06, day07, day08, day09, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day27, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55];
 
 export function getLessonByDay(day: number): Lesson | undefined {
   return lessons.find((lesson) => lesson.day === day);

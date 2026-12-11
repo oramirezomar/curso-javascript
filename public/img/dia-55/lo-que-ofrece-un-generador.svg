@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 374" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Lo que ofrece un generador</title>
+  <desc id="d">Seis tarjetas: function con asterisco define un generador sin ejecutar su cuerpo, yield entrega un valor y pausa, return termina el generador, next con un valor lo reanuda y ese valor es el resultado del yield, return y throw cierran o interrumpen desde fuera ejecutando los finally, y yield con asterisco delega en otro iterable.</desc>
+  <rect width="860" height="374" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Lo que ofrece un generador</text>
+  <rect x="20" y="56" width="400" height="90" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="38" y="90" text-anchor="start" font-size="14" font-weight="800" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">function* nombre() { }</text>
+  <text x="38" y="114" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">Define un generador. Llamarlo crea el objeto, y no</text>
+  <text x="38" y="132" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">ejecuta el cuerpo</text>
+  <rect x="440" y="56" width="400" height="90" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="458" y="90" text-anchor="start" font-size="14" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">yield valor</text>
+  <text x="458" y="114" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">Entrega un valor y pausa el generador hasta el</text>
+  <text x="458" y="132" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">siguiente next()</text>
+  <rect x="20" y="160" width="400" height="90" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="38" y="194" text-anchor="start" font-size="14" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">return valor</text>
+  <text x="38" y="218" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a">Termina el generador. El valor sale en next(), y no</text>
+  <text x="38" y="236" text-anchor="start" font-size="12" font-weight="500" fill="#1e3a8a">en for...of</text>
+  <rect x="440" y="160" width="400" height="90" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="458" y="194" text-anchor="start" font-size="14" font-weight="800" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">gen.next(x)</text>
+  <text x="458" y="218" text-anchor="start" font-size="12" font-weight="500" fill="#4c1d95">Reanuda el generador, y x pasa a ser el resultado</text>
+  <text x="458" y="236" text-anchor="start" font-size="12" font-weight="500" fill="#4c1d95">del yield</text>
+  <rect x="20" y="264" width="400" height="90" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="38" y="298" text-anchor="start" font-size="14" font-weight="800" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">gen.return(x) y gen.throw(e)</text>
+  <text x="38" y="322" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">Cierran o interrumpen desde fuera. Los finally se</text>
+  <text x="38" y="340" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">ejecutan</text>
+  <rect x="440" y="264" width="400" height="90" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="458" y="298" text-anchor="start" font-size="14" font-weight="800" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">yield* otroIterable</text>
+  <text x="458" y="322" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">Delega en otro iterable o generador, y entrega sus</text>
+  <text x="458" y="340" text-anchor="start" font-size="12" font-weight="500" fill="#7c2d12">valores</text>
+</svg>

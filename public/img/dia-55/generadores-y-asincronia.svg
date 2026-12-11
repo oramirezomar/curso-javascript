@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 406" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Un generador normal no espera y uno asíncrono sí</title>
+  <desc id="d">A la izquierda, un generador normal con setTimeout dentro: los tres yield salen enseguida y los temporizadores terminan después, en el orden 2, 3, 1, porque el generador es síncrono. A la derecha, un generador asíncrono con for await: cada valor se espera antes de entregarlo, y el consumidor los recibe en el orden en que se generan.</desc>
+  <rect width="860" height="406" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Un generador normal no espera: uno asíncrono sí</text>
+  <rect x="20" y="56" width="400" height="330" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="14" font-weight="800" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">function* con setTimeout dentro</text>
+  <text x="40" y="118" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d">Los tres yield salen enseguida:</text>
+  <rect x="40" y="130" width="76" height="34" rx="8" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="78" y="152" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">yield 1</text>
+  <rect x="130" y="130" width="76" height="34" rx="8" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="168" y="152" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">yield 2</text>
+  <rect x="220" y="130" width="76" height="34" rx="8" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="258" y="152" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">yield 3</text>
+  <text x="40" y="198" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d">Los temporizadores terminan después,</text>
+  <text x="40" y="216" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d">cada uno cuando le toca (30, 10, 20 ms):</text>
+  <rect x="40" y="232" width="76" height="34" rx="8" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="78" y="254" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">fin 2</text>
+  <rect x="130" y="232" width="76" height="34" rx="8" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="168" y="254" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">fin 3</text>
+  <rect x="220" y="232" width="76" height="34" rx="8" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="258" y="254" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">fin 1</text>
+  <text x="40" y="304" text-anchor="start" font-size="13" font-weight="800" fill="#7f1d1d">El generador no esperó a nada:</text>
+  <text x="40" y="326" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">es síncrono. Solo entrega valores</text>
+  <text x="40" y="346" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">cuando se le pide el siguiente.</text>
+  <rect x="440" y="56" width="400" height="330" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="640" y="86" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">async function* con for await</text>
+  <text x="460" y="118" text-anchor="start" font-size="12" font-weight="700" fill="#14532d">Cada valor se espera antes de entregarlo:</text>
+  <rect x="460" y="130" width="76" height="34" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="498" y="152" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">await 1</text>
+  <rect x="550" y="130" width="76" height="34" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="588" y="152" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">await 2</text>
+  <rect x="640" y="130" width="76" height="34" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="678" y="152" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">await 3</text>
+  <text x="460" y="198" text-anchor="start" font-size="12" font-weight="700" fill="#14532d">El consumidor recibe los resultados</text>
+  <text x="460" y="216" text-anchor="start" font-size="12" font-weight="700" fill="#14532d">en el mismo orden en que se generan:</text>
+  <rect x="460" y="232" width="76" height="34" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="498" y="254" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">recibe 1</text>
+  <rect x="550" y="232" width="76" height="34" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="588" y="254" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">recibe 2</text>
+  <rect x="640" y="232" width="76" height="34" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="678" y="254" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">recibe 3</text>
+  <text x="460" y="304" text-anchor="start" font-size="13" font-weight="800" fill="#14532d">Para datos que llegan con el tiempo,</text>
+  <text x="460" y="326" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">se usa un generador asíncrono y el</text>
+  <text x="460" y="346" text-anchor="start" font-size="12" font-weight="600" fill="#14532d">bucle for await...of.</text>
+</svg>
