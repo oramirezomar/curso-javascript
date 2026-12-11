@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Callbacks frente a promesas</title>
+  <desc id="d">Con callbacks anidados, cada paso va dentro del anterior, y el código se desplaza a la derecha; el error se comprueba en cada nivel. Con una cadena de promesas, los pasos están uno debajo de otro, al mismo nivel, y hay un único catch al final para todos los errores.</desc>
+  <rect width="860" height="440" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">El mismo trabajo, de dos formas</text>
+  <rect x="20" y="56" width="400" height="300" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="220" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#7f1d1d">Callbacks anidados</text>
+  <text x="36" y="112" text-anchor="start" font-size="11.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">cuadrado(0,&#160;(e0,&#160;r0)&#160;=&gt;&#160;{</text>
+  <text x="36" y="134" text-anchor="start" font-size="11.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;if&#160;(e0)&#160;return&#160;…;</text>
+  <text x="36" y="156" text-anchor="start" font-size="11.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;cuadrado(1,&#160;(e1,&#160;r1)&#160;=&gt;&#160;{</text>
+  <text x="36" y="178" text-anchor="start" font-size="11.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;if&#160;(e1)&#160;return&#160;…;</text>
+  <text x="36" y="200" text-anchor="start" font-size="11.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;&#160;&#160;cuadrado(2,&#160;(e2,&#160;r2)&#160;=&gt;&#160;{</text>
+  <text x="36" y="222" text-anchor="start" font-size="11.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;if&#160;(e2)&#160;return&#160;…;</text>
+  <text x="36" y="244" text-anchor="start" font-size="11.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;…</text>
+  <text x="36" y="266" text-anchor="start" font-size="11.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;});</text>
+  <text x="36" y="288" text-anchor="start" font-size="11.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;});</text>
+  <text x="36" y="310" text-anchor="start" font-size="11.5" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">});</text>
+  <rect x="440" y="56" width="400" height="300" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="640" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#14532d">Cadena de promesas</text>
+  <text x="456" y="118" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">cuadrado(0)</text>
+  <text x="456" y="146" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;.then(r0&#160;=&gt;&#160;cuadrado(1))</text>
+  <text x="456" y="174" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;.then(r1&#160;=&gt;&#160;cuadrado(2))</text>
+  <text x="456" y="202" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;.then(r2&#160;=&gt;&#160;cuadrado(3))</text>
+  <text x="456" y="230" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;.then(r3&#160;=&gt;&#160;mostrar(r3))</text>
+  <text x="456" y="258" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;.catch(error&#160;=&gt;&#160;tratar(error))</text>
+  <text x="456" y="286" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;.finally(()&#160;=&gt;&#160;limpiar());</text>
+  <text x="640" y="330" text-anchor="middle" font-size="12.5" font-weight="800" fill="#14532d">un solo catch para todos los pasos</text>
+  <rect x="20" y="376" width="820" height="46" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="430" y="404" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Las promesas ordenan los pasos y juntan los errores, y se apoyan en los callbacks de then y catch.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Los tres estados de una promesa</title>
+  <desc id="d">Una promesa empieza pendiente. Si la operación termina bien, se llama a resolver, y pasa a cumplida (fulfilled), con un valor, que recibe el then. Si falla, se llama a rechazar, y pasa a rechazada (rejected), con un motivo, que recibe el catch. Una promesa cumplida o rechazada está resuelta de forma definitiva: no vuelve a cambiar. El finally se ejecuta en ambos casos.</desc>
+  <rect width="860" height="400" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Una promesa nace pendiente y se resuelve una sola vez</text>
+  <rect x="20" y="130" width="200" height="110" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="120" y="170" text-anchor="middle" font-size="17" font-weight="800" fill="#475569">Pendiente</text>
+  <text x="120" y="194" text-anchor="middle" font-size="12.5" font-weight="500" fill="#475569">(pending)</text>
+  <text x="120" y="216" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">aún sin resultado</text>
+  <path d="M222 160 L340 100" stroke="#16a34a" stroke-width="3" fill="none"/>
+  <path d="M334.4 108.3 L340 100 L330.0 99.7" stroke="#16a34a" stroke-width="3" fill="none"/>
+  <text x="230" y="90" text-anchor="start" font-size="12" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">resolver(valor)</text>
+  <path d="M222 214 L340 274" stroke="#b91c1c" stroke-width="3" fill="none"/>
+  <path d="M330.0 274.3 L340 274 L334.4 265.7" stroke="#b91c1c" stroke-width="3" fill="none"/>
+  <text x="230" y="300" text-anchor="start" font-size="12" font-weight="800" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">rechazar(error)</text>
+  <rect x="342" y="56" width="260" height="110" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="472" y="96" text-anchor="middle" font-size="17" font-weight="800" fill="#14532d">Cumplida</text>
+  <text x="472" y="118" text-anchor="middle" font-size="12.5" font-weight="500" fill="#14532d">(fulfilled)</text>
+  <text x="472" y="142" text-anchor="middle" font-size="12" font-weight="500" fill="#14532d">tiene un valor</text>
+  <rect x="342" y="208" width="260" height="110" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="472" y="248" text-anchor="middle" font-size="17" font-weight="800" fill="#7f1d1d">Rechazada</text>
+  <text x="472" y="270" text-anchor="middle" font-size="12.5" font-weight="500" fill="#7f1d1d">(rejected)</text>
+  <text x="472" y="294" text-anchor="middle" font-size="12" font-weight="500" fill="#7f1d1d">tiene un motivo</text>
+  <path d="M604 110 L660 110" stroke="#16a34a" stroke-width="3" fill="none"/>
+  <path d="M651.2 114.8 L660 110 L651.2 105.2" stroke="#16a34a" stroke-width="3" fill="none"/>
+  <rect x="662" y="86" width="178" height="48" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="751" y="116" text-anchor="middle" font-size="12.5" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">.then(valor =&gt; …)</text>
+  <path d="M604 262 L660 262" stroke="#b91c1c" stroke-width="3" fill="none"/>
+  <path d="M651.2 266.8 L660 262 L651.2 257.2" stroke="#b91c1c" stroke-width="3" fill="none"/>
+  <rect x="662" y="238" width="178" height="48" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="751" y="268" text-anchor="middle" font-size="12.5" font-weight="800" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">.catch(error =&gt; …)</text>
+  <rect x="20" y="342" width="820" height="44" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="430" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#78350f">Cumplida o rechazada es «resuelta»: ya no cambia. .finally(() =&gt; …) se ejecuta en los dos casos.</text>
+</svg>

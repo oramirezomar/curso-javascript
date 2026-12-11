@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Una cadena de promesas</title>
+  <desc id="d">Una cadena de promesas encadena then, uno detrás de otro, al mismo nivel. Cada then recibe lo que devolvió el anterior, y si devuelve una promesa, la cadena espera a que se cumpla. Si algún paso falla o lanza un error, se saltan los then siguientes y se ejecuta el catch. Un catch que devuelve un valor recupera la cadena, y los then que le siguen se ejecutan. El finally se ejecuta al final, haya fallado algo o no.</desc>
+  <rect width="860" height="430" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Cada then recibe lo que devolvió el anterior</text>
+  <rect x="20" y="70" width="190" height="70" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="115" y="100" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">cuadrado(0)</text>
+  <text x="115" y="124" text-anchor="middle" font-size="10.5" font-weight="500" fill="#1e3a8a">devuelve un valor o una promesa</text>
+  <path d="M212 105 L228 105" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M219.2 109.8 L228 105 L219.2 100.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="230" y="70" width="190" height="70" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="325" y="100" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">.then → cuadrado(1)</text>
+  <text x="325" y="124" text-anchor="middle" font-size="10.5" font-weight="500" fill="#1e3a8a">devuelve un valor o una promesa</text>
+  <path d="M422 105 L438 105" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M429.2 109.8 L438 105 L429.2 100.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="440" y="70" width="190" height="70" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="535" y="100" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">.then → cuadrado(2)</text>
+  <text x="535" y="124" text-anchor="middle" font-size="10.5" font-weight="500" fill="#1e3a8a">devuelve un valor o una promesa</text>
+  <path d="M632 105 L648 105" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M639.2 109.8 L648 105 L639.2 100.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="650" y="70" width="190" height="70" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="745" y="100" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">.then → fin</text>
+  <text x="745" y="124" text-anchor="middle" font-size="10.5" font-weight="500" fill="#1e3a8a">devuelve un valor o una promesa</text>
+  <text x="420" y="172" text-anchor="middle" font-size="12.5" font-weight="800" fill="#14532d">todo bien: la cadena avanza</text>
+  <rect x="20" y="196" width="820" height="60" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="430" y="222" text-anchor="middle" font-size="13" font-weight="800" fill="#7f1d1d">si un paso devuelve un rechazo o lanza un error, se saltan los .then que faltan</text>
+  <text x="430" y="243" text-anchor="middle" font-size="13" font-weight="800" fill="#7f1d1d">y el control pasa al .catch</text>
+  <path d="M325 142 L325 196" stroke="#b91c1c" stroke-width="2.5" fill="none" stroke-dasharray="6 5"/>
+  <path d="M535 142 L535 196" stroke="#b91c1c" stroke-width="2.5" fill="none" stroke-dasharray="6 5"/>
+  <path d="M745 142 L745 196" stroke="#b91c1c" stroke-width="2.5" fill="none" stroke-dasharray="6 5"/>
+  <path d="M430 258 L430 288" stroke="#b91c1c" stroke-width="3" fill="none"/>
+  <path d="M425.2 279.2 L430 288 L434.8 279.2" stroke="#b91c1c" stroke-width="3" fill="none"/>
+  <rect x="250" y="290" width="360" height="54" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="430" y="314" text-anchor="middle" font-size="14" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">.catch(error =&gt; …)</text>
+  <text x="430" y="334" text-anchor="middle" font-size="12" font-weight="500" fill="#78350f">si devuelve un valor, la cadena continúa</text>
+  <path d="M430 346 L430 366" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M425.2 357.2 L430 366 L434.8 357.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="250" y="368" width="360" height="40" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="430" y="394" text-anchor="middle" font-size="13" font-weight="800" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">.finally(() =&gt; …)  siempre se ejecuta</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Combinar varias promesas</title>
+  <desc id="d">Promise.all espera a que se cumplan todas y devuelve sus valores en el orden de la lista; se rechaza en cuanto una falla. Promise.allSettled espera a que todas terminen, cumplidas o rechazadas, y nunca se rechaza. Promise.race termina con la primera que se resuelve, sea con éxito o con error. Promise.any termina con la primera que se cumple, y solo se rechaza si todas fallan.</desc>
+  <rect width="860" height="440" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Cuatro formas de esperar a varias promesas</text>
+  <rect x="20" y="52" width="142" height="34" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="91.0" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#475569">Método</text>
+  <rect x="172" y="52" width="212" height="34" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="278.0" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#475569">Espera a…</text>
+  <rect x="394" y="52" width="236" height="34" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="512.0" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#475569">Se cumple con…</text>
+  <rect x="640" y="52" width="200" height="34" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="740.0" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#475569">Se rechaza cuando…</text>
+  <rect x="20" y="96" width="142" height="66" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="91.0" y="134" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">Promise.all</text>
+  <rect x="172" y="96" width="212" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="184" y="134" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">todas</text>
+  <rect x="394" y="96" width="236" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="406" y="124" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">un arreglo con todos los</text>
+  <text x="406" y="142" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">valores, en el orden de la lista</text>
+  <rect x="640" y="96" width="200" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="652" y="124" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">alguna se rechaza</text>
+  <text x="652" y="142" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">(en cuanto ocurre)</text>
+  <rect x="20" y="172" width="142" height="66" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="91.0" y="210" text-anchor="middle" font-size="11.5" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">Promise.allSettled</text>
+  <rect x="172" y="172" width="212" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="184" y="210" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">todas, salgan como salgan</text>
+  <rect x="394" y="172" width="236" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="406" y="200" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">un arreglo con el estado</text>
+  <text x="406" y="218" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">y el valor o el motivo de cada una</text>
+  <rect x="640" y="172" width="200" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="652" y="210" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">nunca</text>
+  <rect x="20" y="248" width="142" height="66" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="91.0" y="286" text-anchor="middle" font-size="11.5" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">Promise.race</text>
+  <rect x="172" y="248" width="212" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="184" y="286" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">la primera que termine</text>
+  <rect x="394" y="248" width="236" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="406" y="276" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">el valor de la primera,</text>
+  <text x="406" y="294" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">si se cumple</text>
+  <rect x="640" y="248" width="200" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="652" y="276" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">la primera en terminar</text>
+  <text x="652" y="294" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">es un rechazo</text>
+  <rect x="20" y="324" width="142" height="66" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="91.0" y="362" text-anchor="middle" font-size="11.5" font-weight="800" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">Promise.any</text>
+  <rect x="172" y="324" width="212" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="184" y="362" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">la primera que se cumpla</text>
+  <rect x="394" y="324" width="236" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="406" y="352" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">el valor de la primera</text>
+  <text x="406" y="370" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">que se cumple</text>
+  <rect x="640" y="324" width="200" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <text x="652" y="362" text-anchor="start" font-size="12" font-weight="500" fill="#1f2937">todas se rechazan</text>
+  <rect x="20" y="408" width="820" height="24" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="430" y="425" text-anchor="middle" font-size="12" font-weight="700" fill="#78350f">Con una lista de peticiones independientes, Promise.all tarda lo que la más lenta, no la suma de todas.</text>
+</svg>
