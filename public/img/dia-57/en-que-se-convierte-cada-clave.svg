@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 478" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">En qué se convierte cada clave de un objeto</title>
+  <desc id="d">Un número, un booleano y null se convierten en texto. Un símbolo no se convierte y es una clave aparte. Un objeto se convierte en el texto object Object, así que todos los objetos dan la misma clave. Un array se convierte en el texto de sus elementos separados por comas. Para claves que no sean texto ni símbolos se usa un Map.</desc>
+  <rect width="860" height="478" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">En qué se convierte cada clave</text>
+  <rect x="20" y="56" width="820" height="40" rx="10" fill="#4d290b" stroke="#4d290b" stroke-width="1"/>
+  <text x="36" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Expresión entre corchetes</text>
+  <text x="300" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Clave real</text>
+  <text x="520" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Qué ocurre</text>
+  <rect x="20" y="104" width="820" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="36" y="131" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">1</text>
+  <text x="300" y="131" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">"1"</text>
+  <text x="520" y="131" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El número pasa a texto</text>
+  <rect x="20" y="154" width="820" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="36" y="181" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">true</text>
+  <text x="300" y="181" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">"true"</text>
+  <text x="520" y="181" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El booleano pasa a texto</text>
+  <rect x="20" y="204" width="820" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="36" y="231" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">null</text>
+  <text x="300" y="231" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">"null"</text>
+  <text x="520" y="231" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">Pasa a texto</text>
+  <rect x="20" y="254" width="820" height="42" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="36" y="281" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">Symbol("id")</text>
+  <text x="300" y="281" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">el mismo símbolo</text>
+  <text x="520" y="281" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">No se convierte. Clave aparte</text>
+  <rect x="20" y="304" width="820" height="42" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="36" y="331" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">{ id: 1 }</text>
+  <text x="300" y="331" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">"[object Object]"</text>
+  <text x="520" y="331" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">Todos los objetos dan la misma clave</text>
+  <rect x="20" y="354" width="820" height="42" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="36" y="381" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">[1, 2]</text>
+  <text x="300" y="381" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">"1,2"</text>
+  <text x="520" y="381" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El array pasa a texto</text>
+  <rect x="20" y="410" width="820" height="52" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <text x="430" y="434" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Para claves que no sean texto ni símbolos, y no deban convertirse, se usa un Map.</text>
+  <text x="430" y="452" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">Los nombres que parecen enteros se recorren primero, en orden numérico.</text>
+</svg>

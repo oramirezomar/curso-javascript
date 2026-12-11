@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 412" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Punto o corchetes: cuándo se decide el nombre</title>
+  <desc id="d">Con el punto el nombre de la propiedad es el texto exacto escrito, y la variable no se usa. Con corchetes se calcula la expresión y su resultado es el nombre de la propiedad. En un objeto literal se escribe entre corchetes, y son los nombres de propiedad calculados.</desc>
+  <rect width="860" height="412" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Punto o corchetes: cuándo se decide el nombre</text>
+  <rect x="20" y="56" width="400" height="260" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="220" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#7c2d12">Con el punto: nombre fijo</text>
+  <rect x="40" y="108" width="360" height="40" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="1.8"/>
+  <text x="56" y="134" text-anchor="start" font-size="13" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">const clave = "ciudad";</text>
+  <rect x="40" y="160" width="360" height="40" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="1.8"/>
+  <text x="56" y="186" text-anchor="start" font-size="13" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">objeto.clave = "Lima";</text>
+  <text x="220" y="232" text-anchor="middle" font-size="13" font-weight="600" fill="#7c2d12">Crea la propiedad llamada</text>
+  <text x="220" y="254" text-anchor="middle" font-size="13" font-weight="700" fill="#7c2d12">"clave", con ese texto exacto.</text>
+  <text x="220" y="290" text-anchor="middle" font-size="12" font-weight="500" fill="#7c2d12">La variable no se usa.</text>
+  <rect x="440" y="56" width="400" height="260" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="640" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#14532d">Con corchetes: nombre calculado</text>
+  <rect x="460" y="108" width="360" height="40" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="476" y="134" text-anchor="start" font-size="13" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">const clave = "ciudad";</text>
+  <rect x="460" y="160" width="360" height="40" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="476" y="186" text-anchor="start" font-size="13" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">objeto[clave] = "Lima";</text>
+  <text x="640" y="232" text-anchor="middle" font-size="13" font-weight="600" fill="#14532d">Calcula la expresión entre corchetes</text>
+  <text x="640" y="254" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d">y crea la propiedad "ciudad".</text>
+  <text x="640" y="290" text-anchor="middle" font-size="12" font-weight="500" fill="#14532d">Sirve cualquier expresión: variable, texto, cuenta...</text>
+  <rect x="20" y="336" width="820" height="56" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="430" y="360" text-anchor="middle" font-size="14" font-weight="800" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">En un objeto literal también: { [expresión]: valor }</text>
+  <text x="430" y="380" text-anchor="middle" font-size="12" font-weight="600" fill="#4c1d95">Son los nombres de propiedad calculados, disponibles desde 2015.</text>
+</svg>

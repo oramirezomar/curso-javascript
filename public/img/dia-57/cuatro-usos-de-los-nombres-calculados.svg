@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Cuatro usos de los nombres calculados</title>
+  <desc id="d">Cuatro tarjetas: crear propiedades a partir de datos con corchetes y plantilla de texto, agrupar una lista con una clave calculada, actualizar un campo elegido sin modificar el estado anterior, y elegir una acción por nombre en una tabla de funciones.</desc>
+  <rect width="860" height="400" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Cuatro usos de los nombres calculados</text>
+  <rect x="20" y="56" width="400" height="156" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="14" font-weight="800" fill="#7c2d12">1 · Crear propiedades a partir de datos</text>
+  <rect x="40" y="106" width="360" height="86" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="54" y="134" text-anchor="start" font-size="12" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">usuarios.forEach((u, i) =&gt; {</text>
+  <text x="54" y="156" text-anchor="start" font-size="12" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">  objeto[`id-${i}`] = u;</text>
+  <text x="54" y="178" text-anchor="start" font-size="12" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">})</text>
+  <rect x="440" y="56" width="400" height="156" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="640" y="86" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">2 · Agrupar una lista</text>
+  <rect x="460" y="106" width="360" height="86" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="474" y="134" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">{ ...grupos,</text>
+  <text x="474" y="156" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">  [persona.ciudad]: [...] }</text>
+  <rect x="20" y="226" width="400" height="156" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="220" y="256" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a">3 · Actualizar un campo elegido</text>
+  <rect x="40" y="276" width="360" height="86" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="54" y="304" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">{ ...estado,</text>
+  <text x="54" y="326" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">  [campo]: valor }</text>
+  <rect x="440" y="226" width="400" height="156" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="640" y="256" text-anchor="middle" font-size="14" font-weight="800" fill="#4c1d95">4 · Elegir una acción por nombre</text>
+  <rect x="460" y="276" width="360" height="86" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="474" y="304" text-anchor="start" font-size="12" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">const accion = acciones[nombre];</text>
+  <text x="474" y="326" text-anchor="start" font-size="12" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">accion?.(6, 3);</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Claves que vienen de fuera: tres precauciones</title>
+  <desc id="d">Tres tarjetas. Primera: un objeto vacío ya trae claves heredadas como toString y constructor, y contar con ellas da resultados erróneos; se usa Object.hasOwn, Object.create null o un Map. Segunda: asignar a la clave __proto__ cambia el prototipo, y una clave de un usuario puede contaminar; se filtran las claves peligrosas o se usa un Map. Tercera: dos expresiones pueden dar el mismo nombre y la última pisa a la anterior; se comprueba antes de escribir.</desc>
+  <rect width="860" height="420" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Claves que vienen de fuera: tres precauciones</text>
+  <rect x="20" y="56" width="820" height="106" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="40" y="86" text-anchor="start" font-size="15" font-weight="800" fill="#7c2d12">1 · Claves heredadas</text>
+  <text x="40" y="112" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12">En { } ya existen toString, constructor y otras.</text>
+  <text x="40" y="132" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12">Contar con objeto[palabra] da resultados erróneos.</text>
+  <text x="440" y="86" text-anchor="start" font-size="12" font-weight="800" fill="#7c2d12">Qué hacer</text>
+  <text x="440" y="110" text-anchor="start" font-size="12" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">Object.hasOwn(obj, clave),</text>
+  <text x="440" y="130" text-anchor="start" font-size="12" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">Object.create(null) o un Map</text>
+  <rect x="20" y="176" width="820" height="106" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="40" y="206" text-anchor="start" font-size="15" font-weight="800" fill="#7f1d1d">2 · La clave __proto__</text>
+  <text x="40" y="232" text-anchor="start" font-size="13" font-weight="600" fill="#7f1d1d">obj["__proto__"] = x cambia el prototipo.</text>
+  <text x="40" y="252" text-anchor="start" font-size="13" font-weight="600" fill="#7f1d1d">Una clave que llega de un usuario puede contaminar.</text>
+  <text x="440" y="206" text-anchor="start" font-size="12" font-weight="800" fill="#7f1d1d">Qué hacer</text>
+  <text x="440" y="230" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">Filtrar claves peligrosas, o usar un</text>
+  <text x="440" y="250" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">Map</text>
+  <rect x="20" y="296" width="820" height="106" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="40" y="326" text-anchor="start" font-size="15" font-weight="800" fill="#1e3a8a">3 · Colisiones</text>
+  <text x="40" y="352" text-anchor="start" font-size="13" font-weight="600" fill="#1e3a8a">Dos expresiones pueden dar el mismo nombre.</text>
+  <text x="40" y="372" text-anchor="start" font-size="13" font-weight="600" fill="#1e3a8a">La última asignación pisa a la anterior.</text>
+  <text x="440" y="326" text-anchor="start" font-size="12" font-weight="800" fill="#1e3a8a">Qué hacer</text>
+  <text x="440" y="350" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">Comprobar con in o hasOwn antes de</text>
+  <text x="440" y="370" text-anchor="start" font-size="12" font-weight="700" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">escribir</text>
+</svg>
