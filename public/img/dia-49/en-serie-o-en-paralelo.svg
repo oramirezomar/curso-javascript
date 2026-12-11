@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">En serie o en paralelo</title>
+  <desc id="d">Tres esperas de 100 milisegundos. Con tres await seguidos, cada espera empieza cuando termina la anterior y el total es de unos 300 milisegundos. Con Promise.all, las tres operaciones se crean a la vez y se espera a todas, y el total es de unos 100 milisegundos, lo que tarda la más lenta. Si las operaciones no dependen unas de otras, conviene Promise.all.</desc>
+  <rect width="860" height="400" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Tres esperas de 100 ms</text>
+  <rect x="20" y="56" width="820" height="150" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="36" y="84" text-anchor="start" font-size="14.5" font-weight="800" fill="#78350f">Tres await seguidos: unos 300 ms</text>
+  <rect x="60.0" y="104" width="225.99999999999997" height="40" rx="8" fill="#d97706"/>
+  <text x="175.0" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" font-family="ui-monospace, Menlo, monospace">await a</text>
+  <rect x="290.0" y="104" width="225.99999999999997" height="40" rx="8" fill="#d97706"/>
+  <text x="405.0" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" font-family="ui-monospace, Menlo, monospace">await b</text>
+  <rect x="520.0" y="104" width="225.99999999999997" height="40" rx="8" fill="#d97706"/>
+  <text x="635.0" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" font-family="ui-monospace, Menlo, monospace">await c</text>
+  <text x="36" y="178" text-anchor="start" font-size="12.5" font-weight="500" fill="#78350f">Cada espera empieza cuando termina la anterior.</text>
+  <rect x="20" y="226" width="820" height="150" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="36" y="254" text-anchor="start" font-size="14.5" font-weight="800" fill="#14532d">await Promise.all([a, b, c]): unos 100 ms</text>
+  <rect x="60.0" y="270" width="225.99999999999997" height="12" rx="4" fill="#16a34a"/>
+  <rect x="60.0" y="286" width="225.99999999999997" height="12" rx="4" fill="#16a34a"/>
+  <rect x="60.0" y="302" width="225.99999999999997" height="12" rx="4" fill="#16a34a"/>
+  <text x="300.0" y="296" text-anchor="start" font-size="13" font-weight="800" fill="#14532d">las tres a la vez</text>
+  <text x="36" y="360" text-anchor="start" font-size="12.5" font-weight="500" fill="#14532d">Tarda lo que la más lenta, no la suma. Solo sirve si las operaciones no dependen unas de otras.</text>
+</svg>

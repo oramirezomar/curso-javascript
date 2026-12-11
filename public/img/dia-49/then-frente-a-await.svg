@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">La misma lógica con then y con async y await</title>
+  <desc id="d">La cadena de promesas con then y catch y la función async con await y try catch hacen lo mismo. Con await, cada paso se guarda en una variable, y los errores se tratan con try y catch, como en el código síncrono. Por debajo, una función async es una promesa.</desc>
+  <rect width="860" height="440" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Dos formas de escribir lo mismo</text>
+  <rect x="20" y="56" width="400" height="300" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="220" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#78350f">Con then</text>
+  <text x="36" y="112" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">cuadrado(0)</text>
+  <text x="36" y="134" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">&#160;&#160;.then((a)&#160;=&gt;&#160;{</text>
+  <text x="36" y="156" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;mostrar(a);</text>
+  <text x="36" y="178" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;return&#160;cuadrado(1);</text>
+  <text x="36" y="200" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">&#160;&#160;})</text>
+  <text x="36" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">&#160;&#160;.then((b)&#160;=&gt;&#160;{</text>
+  <text x="36" y="244" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;mostrar(b);</text>
+  <text x="36" y="266" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">&#160;&#160;})</text>
+  <text x="36" y="288" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">&#160;&#160;.catch((error)&#160;=&gt;&#160;{</text>
+  <text x="36" y="310" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;tratar(error);</text>
+  <text x="36" y="332" text-anchor="start" font-size="12" font-weight="700" fill="#78350f" font-family="ui-monospace, Menlo, monospace">&#160;&#160;});</text>
+  <rect x="440" y="56" width="400" height="300" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="640" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#14532d">Con async y await</text>
+  <text x="456" y="112" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">async&#160;function&#160;pasos()&#160;{</text>
+  <text x="456" y="134" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;try&#160;{</text>
+  <text x="456" y="156" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;const&#160;a&#160;=&#160;await&#160;cuadrado(0);</text>
+  <text x="456" y="178" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;mostrar(a);</text>
+  <text x="456" y="200" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;const&#160;b&#160;=&#160;await&#160;cuadrado(1);</text>
+  <text x="456" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;mostrar(b);</text>
+  <text x="456" y="244" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;}&#160;catch&#160;(error)&#160;{</text>
+  <text x="456" y="266" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;&#160;&#160;tratar(error);</text>
+  <text x="456" y="288" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">&#160;&#160;}</text>
+  <text x="456" y="310" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">}</text>
+  <text x="456" y="332" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">pasos();</text>
+  <rect x="20" y="376" width="820" height="46" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="430" y="404" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Una función async devuelve siempre una promesa: async y await se construyen sobre las promesas.</text>
+</svg>

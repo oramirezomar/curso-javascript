@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Cuatro trampas de async y await</title>
+  <desc id="d">Primera trampa: olvidar el await da una promesa, y no el valor. Segunda: await solo vale dentro de una función async o en el nivel superior de un módulo. Tercera: forEach no espera a una función async, y hay que usar un bucle for of, o Promise.all con map. Cuarta: dentro de un try, return sin await no deja capturar el rechazo, y return await sí.</desc>
+  <rect width="860" height="460" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Cuatro trampas habituales</text>
+  <rect x="20" y="56" width="400" height="184" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#7f1d1d">1 · Olvidar el await</text>
+  <text x="38" y="120" text-anchor="start" font-size="15" font-weight="800" fill="#b91c1c">✘</text>
+  <text x="62" y="120" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">const r = cuadrado(3);</text>
+  <text x="62" y="140" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">r.resultado → undefined</text>
+  <text x="38" y="184" text-anchor="start" font-size="15" font-weight="800" fill="#15803d">✔</text>
+  <text x="62" y="184" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">const r = await cuadrado(3);</text>
+  <text x="62" y="204" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">r.resultado → 9</text>
+  <rect x="440" y="56" width="400" height="184" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="640" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#78350f">2 · await fuera de async</text>
+  <text x="458" y="120" text-anchor="start" font-size="15" font-weight="800" fill="#b91c1c">✘</text>
+  <text x="482" y="120" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">function f() { await x; }</text>
+  <text x="482" y="140" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">SyntaxError</text>
+  <text x="458" y="184" text-anchor="start" font-size="15" font-weight="800" fill="#15803d">✔</text>
+  <text x="482" y="184" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">async function f() { await x; }</text>
+  <text x="482" y="204" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">o en el nivel superior de un módulo</text>
+  <rect x="20" y="256" width="400" height="184" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="220" y="286" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">3 · forEach con async</text>
+  <text x="38" y="320" text-anchor="start" font-size="15" font-weight="800" fill="#b91c1c">✘</text>
+  <text x="62" y="320" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">lista.forEach(async (x) =&gt; {…})</text>
+  <text x="62" y="340" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">forEach no espera a los await</text>
+  <text x="38" y="384" text-anchor="start" font-size="15" font-weight="800" fill="#15803d">✔</text>
+  <text x="62" y="384" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">for (const x of lista) {…}</text>
+  <text x="62" y="404" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">o await Promise.all(lista.map(…))</text>
+  <rect x="440" y="256" width="400" height="184" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="640" y="286" text-anchor="middle" font-size="16" font-weight="800" fill="#4c1d95">4 · return sin await en un try</text>
+  <text x="458" y="320" text-anchor="start" font-size="15" font-weight="800" fill="#b91c1c">✘</text>
+  <text x="482" y="320" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">try { return promesa; }</text>
+  <text x="482" y="340" text-anchor="start" font-size="12" font-weight="500" fill="#7f1d1d">el catch no captura su rechazo</text>
+  <text x="458" y="384" text-anchor="start" font-size="15" font-weight="800" fill="#15803d">✔</text>
+  <text x="482" y="384" text-anchor="start" font-size="12" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">try { return await promesa; }</text>
+  <text x="482" y="404" text-anchor="start" font-size="12" font-weight="500" fill="#14532d">el catch sí lo captura</text>
+</svg>
