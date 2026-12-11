@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 444" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">El primer argumento de call y apply según el modo</title>
+  <desc id="d">En modo normal, null y undefined se sustituyen por el objeto global y los valores primitivos se envuelven en un objeto. En modo estricto, this vale exactamente lo que se pasa. Pasar null no vuelve al contexto global, solo ocurre en modo normal.</desc>
+  <rect width="860" height="444" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">El primer argumento de call y apply, según el modo</text>
+  <rect x="20" y="56" width="820" height="40" rx="10" fill="#4d290b" stroke="#4d290b" stroke-width="1"/>
+  <text x="36" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Llamada</text>
+  <text x="280" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">this en modo normal</text>
+  <text x="580" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">this en modo estricto</text>
+  <rect x="20" y="104" width="820" height="46" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="36" y="133" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">f.call(null)</text>
+  <text x="280" y="133" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El objeto global</text>
+  <text x="580" y="133" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">null</text>
+  <rect x="20" y="158" width="820" height="46" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="36" y="187" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">f.call(undefined)</text>
+  <text x="280" y="187" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El objeto global</text>
+  <text x="580" y="187" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">undefined</text>
+  <rect x="20" y="212" width="820" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="36" y="241" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">f.call(5)</text>
+  <text x="280" y="241" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">Un objeto Number que envuelve el 5</text>
+  <text x="580" y="241" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El número 5, tal cual</text>
+  <rect x="20" y="266" width="820" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="36" y="295" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">f.call("hola")</text>
+  <text x="280" y="295" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">Un objeto String</text>
+  <text x="580" y="295" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">El texto, tal cual</text>
+  <rect x="20" y="320" width="820" height="46" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="36" y="349" text-anchor="start" font-size="12" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">f.call(objeto)</text>
+  <text x="280" y="349" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">objeto</text>
+  <text x="580" y="349" text-anchor="start" font-size="12" font-weight="600" fill="#1f2937">objeto</text>
+  <rect x="20" y="378" width="820" height="52" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <text x="430" y="402" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">Pasar null no «vuelve al contexto global»: solo ocurre en modo normal.</text>
+  <text x="430" y="420" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">En modo estricto, this vale exactamente lo que se pasa.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 426" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Qué hace bind</title>
+  <desc id="d">Bind devuelve una función nueva a partir de la original, con this fijo para siempre y con los primeros argumentos ya puestos. Al llamar a la enlazada, se llama a la original con ese this y esos argumentos, más los nuevos. Una función enlazada no se puede volver a enlazar ni cambiar con call o apply, y con new el this enlazado se ignora.</desc>
+  <rect width="860" height="426" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Qué hace bind</text>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4d290b"/></marker></defs>
+  <rect x="20" y="60" width="300" height="120" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="170" y="90" text-anchor="middle" font-size="14" font-weight="800" fill="#7c2d12">Función original</text>
+  <text x="170" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">function mult(a, b)</text>
+  <text x="170" y="142" text-anchor="middle" font-size="12" font-weight="600" fill="#7c2d12">this: lo decide la llamada</text>
+  <text x="170" y="162" text-anchor="middle" font-size="12" font-weight="600" fill="#7c2d12">length: 2</text>
+  <rect x="540" y="60" width="300" height="120" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="690" y="90" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">Función enlazada</text>
+  <text x="690" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">const doble = mult.bind(obj, 2)</text>
+  <text x="690" y="142" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">this: obj, siempre</text>
+  <text x="690" y="162" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">length: 1 · name: "bound mult"</text>
+  <path d="M 324 120 L 536 120" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <text x="430" y="106" text-anchor="middle" font-size="12" font-weight="700" fill="#4d290b" font-family="ui-monospace, Menlo, monospace">bind(obj, 2)</text>
+  <rect x="20" y="210" width="820" height="80" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <text x="40" y="240" text-anchor="start" font-size="14" font-weight="800" fill="#1e293b" font-family="ui-monospace, Menlo, monospace">doble(5)</text>
+  <text x="150" y="240" text-anchor="start" font-size="14" font-weight="700" fill="#1e293b" font-family="ui-monospace, Menlo, monospace">→  mult.call(obj, 2, 5)</text>
+  <text x="520" y="240" text-anchor="start" font-size="14" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">→  10</text>
+  <text x="40" y="270" text-anchor="start" font-size="12" font-weight="600" fill="#334155">Los argumentos fijados van primero. Los que se pasan después se añaden.</text>
+  <rect x="20" y="316" width="400" height="90" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="220" y="344" text-anchor="middle" font-size="13" font-weight="800" fill="#7f1d1d">Lo que bind no deja hacer</text>
+  <text x="40" y="370" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">Volver a enlazar: el primer this gana.</text>
+  <text x="40" y="392" text-anchor="start" font-size="12" font-weight="600" fill="#7f1d1d">Cambiarlo con call o apply.</text>
+  <rect x="440" y="316" width="400" height="90" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="640" y="344" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">Con new</text>
+  <text x="460" y="370" text-anchor="start" font-size="12" font-weight="600" fill="#1e3a8a">El this enlazado se ignora: new crea</text>
+  <text x="460" y="392" text-anchor="start" font-size="12" font-weight="600" fill="#1e3a8a">su objeto, y los argumentos fijados se usan.</text>
+</svg>

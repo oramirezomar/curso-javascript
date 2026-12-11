@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 464" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Usos clásicos de call, apply y bind y su alternativa actual</title>
+  <desc id="d">Math.max con apply se sustituye por el operador spread. Slice con call sobre arguments, por parámetros rest. Slice con call sobre un array-like, por Array.from. Guardar this en una variable, por una función flecha. Enlazar con bind en el constructor, por un campo con función flecha. Padre call this, por clases y super. Siguen siendo válidos, y se ven en mucho código existente.</desc>
+  <rect width="860" height="464" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Usos clásicos y su alternativa actual</text>
+  <rect x="20" y="56" width="820" height="40" rx="10" fill="#4d290b" stroke="#4d290b" stroke-width="1"/>
+  <text x="36" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Código clásico</text>
+  <text x="400" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Alternativa actual</text>
+  <text x="660" y="82" text-anchor="start" font-size="13" font-weight="800" fill="#fffdf7">Qué se usa</text>
+  <rect x="20" y="104" width="820" height="44" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="28" y="109" width="360" height="34" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="396" y="109" width="250" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="38" y="131" text-anchor="start" font-size="11" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">Math.max.apply(null, numeros)</text>
+  <text x="406" y="131" text-anchor="start" font-size="11" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">Math.max(...numeros)</text>
+  <text x="660" y="131" text-anchor="start" font-size="12" font-weight="600" fill="#334155">El operador spread</text>
+  <rect x="20" y="154" width="820" height="44" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="28" y="159" width="360" height="34" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="396" y="159" width="250" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="38" y="181" text-anchor="start" font-size="11" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">Array.prototype.slice.call(arguments)</text>
+  <text x="406" y="181" text-anchor="start" font-size="11" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">function f(...args)</text>
+  <text x="660" y="181" text-anchor="start" font-size="12" font-weight="600" fill="#334155">Parámetros rest</text>
+  <rect x="20" y="204" width="820" height="44" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="28" y="209" width="360" height="34" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="396" y="209" width="250" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="38" y="231" text-anchor="start" font-size="11" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">Array.prototype.slice.call(arrayLike)</text>
+  <text x="406" y="231" text-anchor="start" font-size="11" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">Array.from(arrayLike)</text>
+  <text x="660" y="231" text-anchor="start" font-size="12" font-weight="600" fill="#334155">Array.from</text>
+  <rect x="20" y="254" width="820" height="44" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="28" y="259" width="360" height="34" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="396" y="259" width="250" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="38" y="281" text-anchor="start" font-size="11" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">var that = this;</text>
+  <text x="406" y="281" text-anchor="start" font-size="11" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">() =&gt; { … this … }</text>
+  <text x="660" y="281" text-anchor="start" font-size="12" font-weight="600" fill="#334155">Función flecha</text>
+  <rect x="20" y="304" width="820" height="44" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="28" y="309" width="360" height="34" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="396" y="309" width="250" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="38" y="331" text-anchor="start" font-size="11" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">this.metodo = this.metodo.bind(this)</text>
+  <text x="406" y="331" text-anchor="start" font-size="11" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">metodo = () =&gt; { … }</text>
+  <text x="660" y="331" text-anchor="start" font-size="12" font-weight="600" fill="#334155">Campo flecha en una clase</text>
+  <rect x="20" y="354" width="820" height="44" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="28" y="359" width="360" height="34" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="396" y="359" width="250" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="38" y="381" text-anchor="start" font-size="11" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">Padre.call(this, nombre)</text>
+  <text x="406" y="381" text-anchor="start" font-size="11" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">class Hijo extends Padre</text>
+  <text x="660" y="381" text-anchor="start" font-size="12" font-weight="600" fill="#334155">Clases y super()</text>
+  <rect x="20" y="408" width="820" height="40" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <text x="430" y="434" text-anchor="middle" font-size="12" font-weight="800" fill="#334155">call, apply y bind siguen siendo válidos, y se ven en mucho código existente.</text>
+</svg>
