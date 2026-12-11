@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 416" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Los dos protocolos de iteración</title>
+  <desc id="d">El protocolo iterable exige un método con la clave Symbol.iterator, sin argumentos, que devuelve un iterador. El protocolo iterador exige un método next que devuelve un objeto con value y done, y opcionalmente un método return para cerrar recursos. Un iterador iterable devuelve this en su Symbol.iterator, y los iteradores incorporados lo son.</desc>
+  <rect width="860" height="416" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Los dos protocolos de iteración</text>
+  <rect x="20" y="56" width="400" height="250" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="220" y="88" text-anchor="middle" font-size="16" font-weight="800" fill="#7c2d12">Protocolo iterable</text>
+  <text x="220" y="114" text-anchor="middle" font-size="12" font-weight="600" fill="#7c2d12">«Se puede recorrer»</text>
+  <rect x="40" y="130" width="360" height="56" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="1.8"/>
+  <text x="56" y="154" text-anchor="start" font-size="14" font-weight="800" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">[Symbol.iterator]()</text>
+  <text x="56" y="174" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">sin argumentos, devuelve un iterador</text>
+  <text x="40" y="222" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">Lo tienen arrays, textos, Set, Map...</text>
+  <text x="40" y="246" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">Lo puede añadir cualquier objeto propio.</text>
+  <text x="40" y="270" text-anchor="start" font-size="12" font-weight="600" fill="#7c2d12">Un objeto normal no lo tiene.</text>
+  <rect x="440" y="56" width="400" height="250" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="640" y="88" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">Protocolo iterador</text>
+  <text x="640" y="114" text-anchor="middle" font-size="12" font-weight="600" fill="#1e3a8a">«Entrega valores de uno en uno»</text>
+  <rect x="460" y="130" width="360" height="56" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="476" y="154" text-anchor="start" font-size="14" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">next()</text>
+  <text x="476" y="174" text-anchor="start" font-size="12" font-weight="600" fill="#1e3a8a">devuelve { value, done }</text>
+  <text x="460" y="222" text-anchor="start" font-size="12" font-weight="600" fill="#1e3a8a">Opcional: return(), para cerrar lo abierto</text>
+  <text x="460" y="246" text-anchor="start" font-size="12" font-weight="600" fill="#1e3a8a">al salir antes de tiempo.</text>
+  <text x="460" y="270" text-anchor="start" font-size="12" font-weight="600" fill="#1e3a8a">Con done en true, el recorrido termina.</text>
+  <rect x="20" y="326" width="820" height="70" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="430" y="356" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">Iterador iterable: un iterador cuyo [Symbol.iterator]() devuelve this</text>
+  <text x="430" y="380" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">Los iteradores incorporados lo son, y por eso se pueden pasar a for...of o al operador de propagación.</text>
+</svg>

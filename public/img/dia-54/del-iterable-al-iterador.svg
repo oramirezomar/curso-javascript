@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 424" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Del iterable al iterador y a cada valor</title>
+  <desc id="d">Un iterable, como un array, entrega un iterador al llamar a su método con la clave Symbol.iterator. El iterador recuerda dónde va y tiene el método next, que devuelve un objeto con value y done. Sobre el array 10, 20, 30, las tres primeras llamadas devuelven cada valor con done en false, y la cuarta devuelve value undefined y done en true.</desc>
+  <rect width="860" height="424" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Del iterable al iterador, y de ahí a cada valor</text>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4d290b"/></marker></defs>
+  <rect x="20" y="60" width="180" height="110" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="110" y="92" text-anchor="middle" font-size="16" font-weight="800" fill="#7c2d12">Iterable</text>
+  <text x="110" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">[10, 20, 30]</text>
+  <text x="110" y="148" text-anchor="middle" font-size="11" font-weight="500" fill="#7c2d12">array, texto, Set, Map</text>
+  <rect x="340" y="60" width="180" height="110" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="430" y="92" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">Iterador</text>
+  <text x="430" y="122" text-anchor="middle" font-size="13" font-weight="600" fill="#1e3a8a">recuerda dónde va</text>
+  <text x="430" y="148" text-anchor="middle" font-size="12" font-weight="500" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">tiene next()</text>
+  <rect x="660" y="60" width="180" height="110" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="750" y="92" text-anchor="middle" font-size="16" font-weight="800" fill="#14532d">Resultado</text>
+  <text x="750" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">{ value, done }</text>
+  <text x="750" y="148" text-anchor="middle" font-size="12" font-weight="500" fill="#14532d">uno por cada next()</text>
+  <path d="M 204 125 L 336 125" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <text x="270" y="106" text-anchor="middle" font-size="10" font-weight="700" fill="#4d290b" font-family="ui-monospace, Menlo, monospace">[Symbol.iterator]()</text>
+  <path d="M 524 125 L 656 125" stroke="#4d290b" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <text x="590" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#4d290b" font-family="ui-monospace, Menlo, monospace">next()</text>
+  <rect x="20" y="214" width="820" height="190" rx="12" fill="#fffdf7" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="40" y="244" text-anchor="start" font-size="14" font-weight="800" fill="#4d290b">Llamadas sucesivas a next() sobre [10, 20, 30]</text>
+  <text x="40" y="279" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">next() 1.ª</text>
+  <rect x="150" y="258" width="320" height="28" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="166" y="277" text-anchor="start" font-size="13" font-weight="600" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">{ value: 10, done: false }</text>
+  <text x="40" y="313" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">next() 2.ª</text>
+  <rect x="150" y="292" width="320" height="28" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="166" y="311" text-anchor="start" font-size="13" font-weight="600" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">{ value: 20, done: false }</text>
+  <text x="40" y="347" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">next() 3.ª</text>
+  <rect x="150" y="326" width="320" height="28" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="166" y="345" text-anchor="start" font-size="13" font-weight="600" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">{ value: 30, done: false }</text>
+  <text x="40" y="381" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">next() 4.ª</text>
+  <rect x="150" y="360" width="320" height="28" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="166" y="379" text-anchor="start" font-size="13" font-weight="600" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">{ value: undefined, done: true }</text>
+  <text x="500" y="276" text-anchor="start" font-size="13" font-weight="600" fill="#14532d">Mientras done es false, hay más valores.</text>
+  <text x="500" y="380" text-anchor="start" font-size="13" font-weight="600" fill="#7f1d1d">Con done en true, el recorrido termina.</text>
+</svg>
