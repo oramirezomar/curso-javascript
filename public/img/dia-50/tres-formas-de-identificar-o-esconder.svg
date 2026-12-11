@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 376" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Tres formas de identificar o esconder una propiedad</title>
+  <desc id="d">Un símbolo propio es único y evita choques de nombres, pero se puede descubrir. Un símbolo del registro global creado con Symbol.for se comparte por su clave en todo el programa. Un campo privado de clase con almohadilla solo es accesible dentro de la clase, y es la privacidad real.</desc>
+  <rect width="860" height="376" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Tres formas de identificar o esconder una propiedad</text>
+  <rect x="20" y="56" width="260" height="300" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="150" y="92" text-anchor="middle" font-size="16" font-weight="800" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">Symbol("x")</text>
+  <text x="150" y="122" text-anchor="middle" font-size="14" font-weight="800" fill="#7c2d12">Símbolo propio</text>
+  <text x="44" y="164" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">Único en todo el programa.</text>
+  <text x="44" y="188" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">Evita choques de nombres.</text>
+  <text x="44" y="212" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">Se puede descubrir con</text>
+  <text x="44" y="236" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">getOwnPropertySymbols.</text>
+  <rect x="40" y="300" width="220" height="38" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+  <text x="150" y="325" text-anchor="middle" font-size="14" font-weight="800" fill="#7c2d12">Ocultar a medias.</text>
+  <rect x="300" y="56" width="260" height="300" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="430" y="92" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">Symbol.for("x")</text>
+  <text x="430" y="122" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a">Símbolo del registro</text>
+  <text x="324" y="164" text-anchor="start" font-size="13" font-weight="500" fill="#1e3a8a">Misma clave, mismo símbolo,</text>
+  <text x="324" y="188" text-anchor="start" font-size="13" font-weight="500" fill="#1e3a8a">en cualquier archivo o frame.</text>
+  <text x="324" y="212" text-anchor="start" font-size="13" font-weight="500" fill="#1e3a8a">Sirve para compartir un</text>
+  <text x="324" y="236" text-anchor="start" font-size="13" font-weight="500" fill="#1e3a8a">identificador.</text>
+  <rect x="320" y="300" width="220" height="38" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="430" y="325" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a">No es privado ni único.</text>
+  <rect x="580" y="56" width="260" height="300" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="710" y="92" text-anchor="middle" font-size="16" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">#campo</text>
+  <text x="710" y="122" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">Campo privado de clase</text>
+  <text x="604" y="164" text-anchor="start" font-size="13" font-weight="500" fill="#14532d">Solo se ve dentro de la clase.</text>
+  <text x="604" y="188" text-anchor="start" font-size="13" font-weight="500" fill="#14532d">Fuera, es un SyntaxError.</text>
+  <text x="604" y="212" text-anchor="start" font-size="13" font-weight="500" fill="#14532d">No aparece en ninguna</text>
+  <text x="604" y="236" text-anchor="start" font-size="13" font-weight="500" fill="#14532d">lista de claves.</text>
+  <rect x="600" y="300" width="220" height="38" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <text x="710" y="325" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">Privacidad real.</text>
+</svg>

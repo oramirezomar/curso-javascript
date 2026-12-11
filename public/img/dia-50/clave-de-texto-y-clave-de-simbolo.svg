@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 402" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Una clave de texto y una clave de símbolo conviven</title>
+  <desc id="d">Un objeto puede tener una propiedad con clave de texto NOMBRE y otra con la clave de símbolo NOMBRE a la vez. Con el punto o con corchetes y texto se lee la de texto. Con corchetes y la variable que guarda el símbolo se lee la del símbolo.</desc>
+  <rect width="860" height="402" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Una clave de texto y una clave de símbolo conviven</text>
+  <rect x="20" y="56" width="400" height="250" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="14" font-weight="800" fill="#1e293b" font-family="ui-monospace, Menlo, monospace">const NOMBRE = Symbol("nombre")</text>
+  <text x="220" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#475569" font-family="ui-monospace, Menlo, monospace">persona</text>
+  <rect x="50" y="124" width="340" height="60" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="66" y="148" text-anchor="start" font-size="12" font-weight="700" fill="#7c2d12">clave de texto</text>
+  <text x="66" y="170" text-anchor="start" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">persona.NOMBRE = "Camila"</text>
+  <rect x="50" y="200" width="340" height="60" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="66" y="224" text-anchor="start" font-size="12" font-weight="700" fill="#14532d">clave de símbolo</text>
+  <text x="66" y="246" text-anchor="start" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">persona[NOMBRE] = "Mariana"</text>
+  <text x="220" y="288" text-anchor="middle" font-size="13" font-weight="500" fill="#334155">Dos propiedades distintas en el mismo objeto.</text>
+  <rect x="440" y="56" width="400" height="250" rx="12" fill="#fffdf7" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="640" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#4d290b">Cómo se lee cada una</text>
+  <text x="462" y="130" text-anchor="start" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">persona.NOMBRE</text>
+  <text x="630" y="130" text-anchor="start" font-size="16" font-weight="700" fill="#64748b">→</text>
+  <text x="660" y="130" text-anchor="start" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">"Camila"</text>
+  <text x="462" y="170" text-anchor="start" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">persona["NOMBRE"]</text>
+  <text x="630" y="170" text-anchor="start" font-size="16" font-weight="700" fill="#64748b">→</text>
+  <text x="660" y="170" text-anchor="start" font-size="14" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">"Camila"</text>
+  <text x="462" y="210" text-anchor="start" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">persona[NOMBRE]</text>
+  <text x="630" y="210" text-anchor="start" font-size="16" font-weight="700" fill="#64748b">→</text>
+  <text x="660" y="210" text-anchor="start" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">"Mariana"</text>
+  <text x="640" y="262" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Con símbolo, siempre corchetes:</text>
+  <text x="640" y="282" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">el punto busca una clave de texto.</text>
+  <rect x="20" y="326" width="820" height="56" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="430" y="360" text-anchor="middle" font-size="14" font-weight="700" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">En un objeto literal: { [NOMBRE]: "Valentina", nombre: "Lucía" }</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 478" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Quién ve las propiedades con clave de símbolo</title>
+  <desc id="d">Las claves de símbolo no aparecen en for in, ni en Object.keys, values o entries, ni en Object.getOwnPropertyNames, ni en JSON.stringify. Sí las ven Object.getOwnPropertySymbols, Reflect.ownKeys, Object.assign y el spread, que las copian.</desc>
+  <rect width="860" height="478" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Quién ve las propiedades con clave de símbolo</text>
+  <rect x="20" y="56" width="820" height="40" rx="10" fill="#4d290b" stroke="#4d290b" stroke-width="1"/>
+  <text x="36" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">Herramienta</text>
+  <text x="400" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">¿Ve el símbolo?</text>
+  <text x="520" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">Qué hace</text>
+  <rect x="20" y="104" width="820" height="44" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="36" y="132" text-anchor="start" font-size="13" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">for...in</text>
+  <text x="460" y="133" text-anchor="middle" font-size="15" font-weight="800" fill="#b91c1c">No</text>
+  <text x="520" y="132" text-anchor="start" font-size="13" font-weight="500" fill="#334155">recorre claves de texto enumerables</text>
+  <rect x="20" y="156" width="820" height="44" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="36" y="184" text-anchor="start" font-size="13" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">Object.keys / values / entries</text>
+  <text x="460" y="185" text-anchor="middle" font-size="15" font-weight="800" fill="#b91c1c">No</text>
+  <text x="520" y="184" text-anchor="start" font-size="13" font-weight="500" fill="#334155">solo claves de texto enumerables</text>
+  <rect x="20" y="208" width="820" height="44" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="36" y="236" text-anchor="start" font-size="13" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">Object.getOwnPropertyNames</text>
+  <text x="460" y="237" text-anchor="middle" font-size="15" font-weight="800" fill="#b91c1c">No</text>
+  <text x="520" y="236" text-anchor="start" font-size="13" font-weight="500" fill="#334155">claves de texto, enumerables o no</text>
+  <rect x="20" y="260" width="820" height="44" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="36" y="288" text-anchor="start" font-size="13" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">JSON.stringify</text>
+  <text x="460" y="289" text-anchor="middle" font-size="15" font-weight="800" fill="#b91c1c">No</text>
+  <text x="520" y="288" text-anchor="start" font-size="13" font-weight="500" fill="#334155">ignora las claves de símbolo</text>
+  <rect x="20" y="312" width="820" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="340" text-anchor="start" font-size="13" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">Object.getOwnPropertySymbols</text>
+  <text x="460" y="341" text-anchor="middle" font-size="15" font-weight="800" fill="#15803d">Sí</text>
+  <text x="520" y="340" text-anchor="start" font-size="13" font-weight="500" fill="#334155">devuelve un array con los símbolos</text>
+  <rect x="20" y="364" width="820" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="392" text-anchor="start" font-size="13" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">Reflect.ownKeys</text>
+  <text x="460" y="393" text-anchor="middle" font-size="15" font-weight="800" fill="#15803d">Sí</text>
+  <text x="520" y="392" text-anchor="start" font-size="13" font-weight="500" fill="#334155">devuelve textos y símbolos</text>
+  <rect x="20" y="416" width="820" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="444" text-anchor="start" font-size="13" font-weight="700" fill="#1f2937" font-family="ui-monospace, Menlo, monospace">Object.assign y el spread { ...obj }</text>
+  <text x="460" y="445" text-anchor="middle" font-size="15" font-weight="800" fill="#15803d">Sí</text>
+  <text x="520" y="444" text-anchor="start" font-size="13" font-weight="500" fill="#334155">copian también los símbolos</text>
+</svg>

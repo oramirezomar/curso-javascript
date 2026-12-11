@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 442" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Cadenas iguales frente a símbolos distintos</title>
+  <desc id="d">Dos cadenas con el mismo texto son iguales con el operador de igualdad estricta. Dos símbolos creados con la misma descripción nunca son iguales, porque cada llamada a Symbol crea un valor único. El tipo de un símbolo es symbol, es un valor primitivo y no se crea con new.</desc>
+  <rect width="860" height="442" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Cadenas iguales frente a símbolos distintos</text>
+  <rect x="20" y="56" width="400" height="290" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#7c2d12">Dos cadenas</text>
+  <rect x="50" y="110" width="150" height="52" rx="12" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+  <text x="125" y="142" text-anchor="middle" font-size="16" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">"hola"</text>
+  <rect x="240" y="110" width="150" height="52" rx="12" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+  <text x="315" y="142" text-anchor="middle" font-size="16" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">"hola"</text>
+  <text x="220" y="140" text-anchor="middle" font-size="22" font-weight="800" fill="#7c2d12">=</text>
+  <text x="220" y="206" text-anchor="middle" font-size="15" font-weight="700" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">"hola" === "hola"</text>
+  <text x="220" y="240" text-anchor="middle" font-size="26" font-weight="800" fill="#15803d">true</text>
+  <text x="220" y="282" text-anchor="middle" font-size="13" font-weight="500" fill="#7c2d12">Se comparan por su contenido:</text>
+  <text x="220" y="302" text-anchor="middle" font-size="13" font-weight="500" fill="#7c2d12">si el texto es el mismo, son iguales.</text>
+  <rect x="440" y="56" width="400" height="290" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="640" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#14532d">Dos símbolos</text>
+  <rect x="470" y="110" width="150" height="52" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="545" y="142" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">Symbol("hola")</text>
+  <rect x="660" y="110" width="150" height="52" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="735" y="142" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">Symbol("hola")</text>
+  <text x="640" y="140" text-anchor="middle" font-size="22" font-weight="800" fill="#14532d">≠</text>
+  <text x="640" y="206" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d" font-family="ui-monospace, Menlo, monospace">simbolo1 === simbolo2</text>
+  <text x="640" y="240" text-anchor="middle" font-size="26" font-weight="800" fill="#b91c1c">false</text>
+  <text x="640" y="282" text-anchor="middle" font-size="13" font-weight="500" fill="#14532d">Cada llamada crea un valor único:</text>
+  <text x="640" y="302" text-anchor="middle" font-size="13" font-weight="500" fill="#14532d">la descripción solo es una etiqueta.</text>
+  <rect x="20" y="366" width="820" height="56" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="430" y="400" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">typeof Symbol("hola") → "symbol": un tipo primitivo, sin new.</text>
+</svg>
