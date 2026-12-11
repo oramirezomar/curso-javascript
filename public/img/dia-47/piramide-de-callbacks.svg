@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">La pirámide de callbacks</title>
+  <desc id="d">Cuando cada paso necesita que termine el anterior, los callbacks se anidan: cuadrado de 0 contiene a cuadrado de 1, que contiene a cuadrado de 2, que contiene a cuadrado de 3. Cada nivel añade una sangría, y el código crece hacia la derecha en forma de pirámide. El orden está garantizado, porque cada paso empieza cuando termina el anterior, pero el código es difícil de leer, y los errores hay que tratarlos en cada nivel.</desc>
+  <rect width="860" height="440" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Callbacks anidados: la «pirámide del infierno»</text>
+  <rect x="24" y="56" width="520" height="300" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="38" y="84" text-anchor="start" font-size="13" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">cuadrado(0, (v0, r0) => {</text>
+  <rect x="70" y="114" width="474" height="242" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="84" y="142" text-anchor="start" font-size="13" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">cuadrado(1, (v1, r1) => {</text>
+  <rect x="116" y="172" width="428" height="184" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="130" y="200" text-anchor="start" font-size="13" font-weight="800" fill="#78350f" font-family="ui-monospace, Menlo, monospace">cuadrado(2, (v2, r2) => {</text>
+  <rect x="162" y="230" width="382" height="126" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="176" y="258" text-anchor="start" font-size="13" font-weight="800" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">cuadrado(3, (v3, r3) => {</text>
+  <text x="176" y="296" text-anchor="start" font-size="12" font-weight="600" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">console.log(...)  // 3 al cuadrado</text>
+  <text x="176" y="320" text-anchor="start" font-size="12" font-weight="600" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">fin</text>
+  <rect x="580" y="56" width="260" height="160" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="710" y="84" text-anchor="middle" font-size="15" font-weight="800" fill="#14532d">Qué da</text>
+  <text x="710" y="110" text-anchor="middle" font-size="12.5" font-weight="500" fill="#14532d">El orden queda garantizado:</text>
+  <text x="710" y="132" text-anchor="middle" font-size="12.5" font-weight="500" fill="#14532d">cada paso espera al anterior.</text>
+  <text x="710" y="154" text-anchor="middle" font-size="12.5" font-weight="500" fill="#14532d">Es el primer mecanismo</text>
+  <text x="710" y="176" text-anchor="middle" font-size="12.5" font-weight="500" fill="#14532d">de JavaScript para eso.</text>
+  <rect x="580" y="232" width="260" height="146" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="710" y="260" text-anchor="middle" font-size="15" font-weight="800" fill="#7f1d1d">Qué cuesta</text>
+  <text x="710" y="286" text-anchor="middle" font-size="12.5" font-weight="500" fill="#7f1d1d">Cada nivel añade una sangría.</text>
+  <text x="710" y="308" text-anchor="middle" font-size="12.5" font-weight="500" fill="#7f1d1d">El código se lee hacia la derecha.</text>
+  <text x="710" y="330" text-anchor="middle" font-size="12.5" font-weight="500" fill="#7f1d1d">Los errores se tratan en</text>
+  <text x="710" y="352" text-anchor="middle" font-size="12.5" font-weight="500" fill="#7f1d1d">cada nivel.</text>
+  <text x="430" y="414" text-anchor="middle" font-size="13" font-weight="700" fill="#4d290b">Con 6 niveles ya es difícil de seguir. Se conoce como «callback hell» o «pyramid of doom».</text>
+</svg>

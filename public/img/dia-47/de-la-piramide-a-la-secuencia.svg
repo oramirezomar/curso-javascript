@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">De la pirámide a la secuencia</title>
+  <desc id="d">Los callbacks anidados forman una pirámide. Una función con nombre que se llama a sí misma desde el callback, paso de cero, paso de uno, paso de dos y paso de tres, produce el mismo orden sin anidar. Las promesas, en la lección 48, y async y await, en la lección 49, resuelven el problema de forma más clara, con un solo lugar para tratar los errores.</desc>
+  <rect width="860" height="420" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">El mismo orden, sin anidar</text>
+  <rect x="20" y="56" width="380" height="240" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="210" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#7f1d1d">Anidados</text>
+  <rect x="40" y="100" width="320" height="194" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="50" y="122" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">cuadrado(0, …</text>
+  <rect x="66" y="138" width="294" height="156" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="76" y="160" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">cuadrado(1, …</text>
+  <rect x="92" y="176" width="268" height="118" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="102" y="198" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">cuadrado(2, …</text>
+  <rect x="118" y="214" width="242" height="80" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="128" y="236" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">cuadrado(3, …</text>
+  <path d="M404 176 L456 176" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M447.2 180.8 L456 176 L447.2 171.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="460" y="56" width="380" height="240" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="650" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#14532d">Funciones con nombre</text>
+  <rect x="560" y="98" width="180" height="26" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="650" y="116" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">paso(0)</text>
+  <path d="M650 126 L650 136" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M645.2 127.2 L650 136 L654.8 127.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="560" y="138" width="180" height="26" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="650" y="156" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">paso(1)</text>
+  <path d="M650 166 L650 176" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M645.2 167.2 L650 176 L654.8 167.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="560" y="178" width="180" height="26" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="650" y="196" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">paso(2)</text>
+  <path d="M650 206 L650 216" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M645.2 207.2 L650 216 L654.8 207.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="560" y="218" width="180" height="26" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="650" y="236" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">paso(3)</text>
+  <path d="M650 246 L650 256" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M645.2 247.2 L650 256 L654.8 247.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="560" y="258" width="180" height="26" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="650" y="276" text-anchor="middle" font-size="13.5" font-weight="800" fill="#475569" font-family="ui-monospace, Menlo, monospace">fin</text>
+  <rect x="20" y="316" width="820" height="84" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="36" y="342" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2937">Para ordenar pasos, la salida es modularizar: funciones con nombre, y un único lugar para los errores.</text>
+  <text x="36" y="366" text-anchor="start" font-size="13" font-weight="500" fill="#475569">Las promesas (lección 48) y async y await (lección 49) lo hacen más claro, y se apoyan en los mismos callbacks.</text>
+  <text x="36" y="388" text-anchor="start" font-size="13" font-weight="500" fill="#475569">Los callbacks siguen siendo imprescindibles: eventos, temporizadores y métodos de arreglos los usan.</text>
+</svg>

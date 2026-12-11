@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Callback síncrono y callback asíncrono</title>
+  <desc id="d">Un callback síncrono, como el de forEach, se ejecuta durante la llamada, antes de la línea siguiente: la secuencia es antes, callback, después. Un callback asíncrono, como el de setTimeout, se programa y la línea siguiente se ejecuta enseguida: la secuencia es programar, línea siguiente, y más tarde el callback. Por eso, un callback síncrono cambia una variable antes de la línea siguiente, y uno asíncrono la cambia después.</desc>
+  <rect width="860" height="400" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">¿Cuándo se ejecuta el callback?</text>
+  <rect x="20" y="56" width="400" height="250" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="17" font-weight="800" fill="#14532d">Síncrono</text>
+  <text x="220" y="106" text-anchor="middle" font-size="12.5" font-weight="500" fill="#14532d">forEach, map, filter…</text>
+  <rect x="80" y="128" width="280" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="220" y="154" text-anchor="middle" font-size="14" font-weight="800" fill="#475569">llamar a la función</text>
+  <path d="M220 170 L220 182" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M215.2 173.2 L220 182 L224.8 173.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="80" y="184" width="280" height="40" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="220" y="210" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">callback</text>
+  <path d="M220 226 L220 238" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M215.2 229.2 L220 238 L224.8 229.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="80" y="240" width="280" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="220" y="266" text-anchor="middle" font-size="14" font-weight="800" fill="#475569">línea siguiente</text>
+  <text x="220" y="296" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14532d">corre dentro de la llamada</text>
+  <rect x="440" y="56" width="400" height="250" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="640" y="86" text-anchor="middle" font-size="17" font-weight="800" fill="#78350f">Asíncrono</text>
+  <text x="640" y="106" text-anchor="middle" font-size="12.5" font-weight="500" fill="#78350f">setTimeout, eventos, red…</text>
+  <rect x="500" y="128" width="280" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="640" y="154" text-anchor="middle" font-size="14" font-weight="800" fill="#475569">programar el callback</text>
+  <path d="M640 170 L640 182" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M635.2 173.2 L640 182 L644.8 173.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="500" y="184" width="280" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="640" y="210" text-anchor="middle" font-size="14" font-weight="800" fill="#475569">línea siguiente</text>
+  <path d="M640 226 L640 238" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <path d="M635.2 229.2 L640 238 L644.8 229.2" stroke="#4d290b" stroke-width="3" fill="none"/>
+  <rect x="500" y="240" width="280" height="40" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="640" y="266" text-anchor="middle" font-size="14" font-weight="800" fill="#78350f">más tarde: el callback</text>
+  <text x="640" y="296" text-anchor="middle" font-size="12.5" font-weight="700" fill="#78350f">espera en una cola a que la pila quede vacía</text>
+  <rect x="20" y="326" width="820" height="54" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="430" y="350" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2937">Un callback es una función que se pasa como argumento a otra función, y esa función la invoca.</text>
+  <text x="430" y="370" text-anchor="middle" font-size="12.5" font-weight="500" fill="#475569">Que sea síncrono o asíncrono lo decide quien lo llama, no el callback.</text>
+</svg>
