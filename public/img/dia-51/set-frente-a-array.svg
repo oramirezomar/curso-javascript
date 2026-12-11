@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 528" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Array y Set, lado a lado</title>
+  <desc id="d">Tabla que compara un array con un Set: tamaño con length o size, repetidos admitidos o descartados, acceso por posición, añadir con push o add, comprobar con includes o has, quitar, vaciar, orden y formas de recorrer.</desc>
+  <rect width="860" height="528" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Array y Set, lado a lado</text>
+  <rect x="20" y="56" width="820" height="40" rx="10" fill="#4d290b" stroke="#4d290b" stroke-width="1"/>
+  <text x="36" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">Necesidad</text>
+  <text x="330" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">Array</text>
+  <text x="580" y="82" text-anchor="start" font-size="14" font-weight="800" fill="#fffdf7">Set</text>
+  <rect x="20" y="104" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="318" y="108" width="240" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="108" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="130" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Cuántos elementos tiene</text>
+  <text x="330" y="130" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">length</text>
+  <text x="580" y="130" text-anchor="start" font-size="13" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">size</text>
+  <rect x="20" y="150" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="318" y="154" width="240" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="154" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="176" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Valores repetidos</text>
+  <text x="330" y="176" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">Los admite</text>
+  <text x="580" y="176" text-anchor="start" font-size="13" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">Los descarta</text>
+  <rect x="20" y="196" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="318" y="200" width="240" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="200" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="222" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Acceso por posición</text>
+  <text x="330" y="222" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">array[0]</text>
+  <text x="580" y="222" text-anchor="start" font-size="13" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">No existe: set[0] es undefined</text>
+  <rect x="20" y="242" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="318" y="246" width="240" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="246" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="268" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Añadir</text>
+  <text x="330" y="268" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">push(valor)</text>
+  <text x="580" y="268" text-anchor="start" font-size="13" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">add(valor)</text>
+  <rect x="20" y="288" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="318" y="292" width="240" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="292" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="314" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Saber si contiene un valor</text>
+  <text x="330" y="314" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">includes(valor)</text>
+  <text x="580" y="314" text-anchor="start" font-size="13" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">has(valor)</text>
+  <rect x="20" y="334" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="318" y="338" width="240" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="338" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="360" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Quitar un valor</text>
+  <text x="330" y="360" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">splice o filter</text>
+  <text x="580" y="360" text-anchor="start" font-size="13" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">delete(valor)</text>
+  <rect x="20" y="380" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="318" y="384" width="240" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="384" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="406" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Vaciar</text>
+  <text x="330" y="406" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">array.length = 0</text>
+  <text x="580" y="406" text-anchor="start" font-size="13" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">clear()</text>
+  <rect x="20" y="426" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="318" y="430" width="240" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="430" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="452" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Orden</text>
+  <text x="330" y="452" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">Por posición</text>
+  <text x="580" y="452" text-anchor="start" font-size="13" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">El de inserción</text>
+  <rect x="20" y="472" width="820" height="40" rx="8" fill="#fffdf7" stroke="#e2c9a1" stroke-width="1.5"/>
+  <rect x="318" y="476" width="240" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="568" y="476" width="264" height="32" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="498" text-anchor="start" font-size="13" font-weight="700" fill="#4d290b">Recorrer</text>
+  <text x="330" y="498" text-anchor="start" font-size="13" font-weight="600" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">for, for...of, forEach</text>
+  <text x="580" y="498" text-anchor="start" font-size="13" font-weight="600" fill="#14532d" font-family="ui-monospace, Menlo, monospace">for...of, forEach</text>
+</svg>

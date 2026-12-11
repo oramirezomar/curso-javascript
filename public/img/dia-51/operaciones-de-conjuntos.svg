@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Operaciones de conjuntos con dos Set</title>
+  <desc id="d">Cuatro esquemas con dos círculos, A con los valores 1, 2, 3 y 4, y B con 3, 4, 5 y 6. La unión da 1, 2, 3, 4, 5 y 6. La intersección da 3 y 4. La diferencia de A menos B da 1 y 2. La diferencia simétrica da 1, 2, 5 y 6.</desc>
+  <rect width="860" height="540" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Operaciones de conjuntos con A = {1, 2, 3, 4} y B = {3, 4, 5, 6}</text>
+  <rect x="20" y="56" width="400" height="224" rx="12" fill="#fffdf7" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="220" y="86" text-anchor="middle" font-size="15" font-weight="800" fill="#4d290b">Unión  (A ∪ B)</text>
+  <clipPath id="cp0"><circle cx="270" cy="156" r="56"/></clipPath>
+  <circle cx="170" cy="156" r="56" fill="#fcd34d" fill-opacity="1" stroke="#d97706" stroke-width="2.5"/>
+  <circle cx="270" cy="156" r="56" fill="#86efac" fill-opacity="1" stroke="#16a34a" stroke-width="2.5"/>
+  <circle cx="170" cy="156" r="56" fill="#60a5fa" clip-path="url(#cp0)"/>
+  <circle cx="170" cy="156" r="56" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="270" cy="156" r="56" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <text x="146" y="161" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2937">A</text>
+  <text x="294" y="161" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2937">B</text>
+  <text x="220" y="244" text-anchor="middle" font-size="12" font-weight="600" fill="#334155" font-family="ui-monospace, Menlo, monospace">new Set([...a, ...b])</text>
+  <text x="220" y="266" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">→ 1, 2, 3, 4, 5, 6</text>
+  <rect x="440" y="56" width="400" height="224" rx="12" fill="#fffdf7" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="640" y="86" text-anchor="middle" font-size="15" font-weight="800" fill="#4d290b">Intersección  (A ∩ B)</text>
+  <clipPath id="cp1"><circle cx="690" cy="156" r="56"/></clipPath>
+  <circle cx="590" cy="156" r="56" fill="#e5e7eb" fill-opacity="1" stroke="#94a3b8" stroke-width="2.5"/>
+  <circle cx="690" cy="156" r="56" fill="#e5e7eb" fill-opacity="1" stroke="#94a3b8" stroke-width="2.5"/>
+  <circle cx="590" cy="156" r="56" fill="#60a5fa" clip-path="url(#cp1)"/>
+  <circle cx="590" cy="156" r="56" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="690" cy="156" r="56" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <text x="566" y="161" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2937">A</text>
+  <text x="714" y="161" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2937">B</text>
+  <text x="640" y="244" text-anchor="middle" font-size="12" font-weight="600" fill="#334155" font-family="ui-monospace, Menlo, monospace">filtrar A con b.has</text>
+  <text x="640" y="266" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">→ 3, 4</text>
+  <rect x="20" y="296" width="400" height="224" rx="12" fill="#fffdf7" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="220" y="326" text-anchor="middle" font-size="15" font-weight="800" fill="#4d290b">Diferencia  (A − B)</text>
+  <clipPath id="cp2"><circle cx="270" cy="396" r="56"/></clipPath>
+  <circle cx="170" cy="396" r="56" fill="#fcd34d" fill-opacity="1" stroke="#d97706" stroke-width="2.5"/>
+  <circle cx="270" cy="396" r="56" fill="#e5e7eb" fill-opacity="1" stroke="#94a3b8" stroke-width="2.5"/>
+  <circle cx="170" cy="396" r="56" fill="#ffffff" clip-path="url(#cp2)"/>
+  <circle cx="170" cy="396" r="56" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="270" cy="396" r="56" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <text x="146" y="401" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2937">A</text>
+  <text x="294" y="401" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2937">B</text>
+  <text x="220" y="484" text-anchor="middle" font-size="12" font-weight="600" fill="#334155" font-family="ui-monospace, Menlo, monospace">filtrar A con !b.has</text>
+  <text x="220" y="506" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">→ 1, 2</text>
+  <rect x="440" y="296" width="400" height="224" rx="12" fill="#fffdf7" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="640" y="326" text-anchor="middle" font-size="15" font-weight="800" fill="#4d290b">Diferencia simétrica  (solo en uno)</text>
+  <clipPath id="cp3"><circle cx="690" cy="396" r="56"/></clipPath>
+  <circle cx="590" cy="396" r="56" fill="#fcd34d" fill-opacity="1" stroke="#d97706" stroke-width="2.5"/>
+  <circle cx="690" cy="396" r="56" fill="#86efac" fill-opacity="1" stroke="#16a34a" stroke-width="2.5"/>
+  <circle cx="590" cy="396" r="56" fill="#ffffff" clip-path="url(#cp3)"/>
+  <circle cx="590" cy="396" r="56" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="690" cy="396" r="56" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <text x="566" y="401" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2937">A</text>
+  <text x="714" y="401" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2937">B</text>
+  <text x="640" y="484" text-anchor="middle" font-size="12" font-weight="600" fill="#334155" font-family="ui-monospace, Menlo, monospace">lo que está en uno solo</text>
+  <text x="640" y="506" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">→ 1, 2, 5, 6</text>
+</svg>

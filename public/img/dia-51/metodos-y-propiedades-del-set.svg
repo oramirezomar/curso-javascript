@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 438" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Lo que se hace con un Set</title>
+  <desc id="d">Ocho tarjetas: new Set crea el conjunto sin repetidos, add añade y devuelve el Set, has devuelve verdadero o falso, delete quita y devuelve verdadero o falso, clear vacía, size indica cuántos valores tiene, for of y forEach recorren en orden de inserción, y el spread o Array.from lo convierten en array.</desc>
+  <rect width="860" height="438" fill="#fffdf7"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#4d290b">Lo que se hace con un Set</text>
+  <rect x="20" y="56" width="400" height="80" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="38" y="90" text-anchor="start" font-size="15" font-weight="800" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">new Set(iterable)</text>
+  <text x="38" y="116" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">Crea el conjunto, y descarta los repetidos</text>
+  <rect x="440" y="56" width="400" height="80" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="458" y="90" text-anchor="start" font-size="15" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">add(valor)</text>
+  <text x="458" y="116" text-anchor="start" font-size="13" font-weight="500" fill="#14532d">Añade un valor, y devuelve el propio Set</text>
+  <rect x="20" y="150" width="400" height="80" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="38" y="184" text-anchor="start" font-size="15" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">has(valor)</text>
+  <text x="38" y="210" text-anchor="start" font-size="13" font-weight="500" fill="#1e3a8a">Devuelve true o false</text>
+  <rect x="440" y="150" width="400" height="80" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="458" y="184" text-anchor="start" font-size="15" font-weight="800" fill="#7f1d1d" font-family="ui-monospace, Menlo, monospace">delete(valor)</text>
+  <text x="458" y="210" text-anchor="start" font-size="13" font-weight="500" fill="#7f1d1d">Quita el valor, y devuelve true o false</text>
+  <rect x="20" y="244" width="400" height="80" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="38" y="278" text-anchor="start" font-size="15" font-weight="800" fill="#4c1d95" font-family="ui-monospace, Menlo, monospace">clear()</text>
+  <text x="38" y="304" text-anchor="start" font-size="13" font-weight="500" fill="#4c1d95">Vacía el conjunto</text>
+  <rect x="440" y="244" width="400" height="80" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="458" y="278" text-anchor="start" font-size="15" font-weight="800" fill="#7c2d12" font-family="ui-monospace, Menlo, monospace">size</text>
+  <text x="458" y="304" text-anchor="start" font-size="13" font-weight="500" fill="#7c2d12">Cuántos valores tiene. No es length</text>
+  <rect x="20" y="338" width="400" height="80" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="38" y="372" text-anchor="start" font-size="15" font-weight="800" fill="#14532d" font-family="ui-monospace, Menlo, monospace">for...of y forEach</text>
+  <text x="38" y="398" text-anchor="start" font-size="13" font-weight="500" fill="#14532d">Recorren en el orden de inserción</text>
+  <rect x="440" y="338" width="400" height="80" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="458" y="372" text-anchor="start" font-size="15" font-weight="800" fill="#1e3a8a" font-family="ui-monospace, Menlo, monospace">[...set] y Array.from(set)</text>
+  <text x="458" y="398" text-anchor="start" font-size="13" font-weight="500" fill="#1e3a8a">Convierten el Set en un array</text>
+</svg>
